@@ -5905,5 +5905,102 @@
                 ]
             }
         ]
+    },
+    {
+        "club": "WOLF PACK Szamotuły",
+        "location": "64-600 Dąbrówka Leśna, ul. Gajowa 1",
+        "latitude": null,
+        "longitude": null,
+        "website": "https://portal.wzss.pl",
+        "competitions": [
+            {
+                "date": "18 kwi 2027",
+                "name": "OTWARTE ZAWODY STRZELECKIE WOLF PACK",
+                "regulation_link": "https://portal.wzss.pl/regulation/1626",
+                "weapons": [
+                    "Karabin:\n                                                    Sportowa",
+                    "Pistolet:\n                                                    Sportowa",
+                    "Strzelba:\n                                                    Sportowa",
+                    "Klasa:\n                                                                                                    Open"
+                ]
+            },
+            {
+                "date": "9 maj 2027",
+                "name": "OTWARTE ZAWODY STRZELECKIE WOLF PACK",
+                "regulation_link": "https://portal.wzss.pl/regulation/1627",
+                "weapons": [
+                    "Karabin:\n                                                    Sportowa",
+                    "Pistolet:\n                                                    Sportowa",
+                    "Strzelba:\n                                                    Sportowa",
+                    "Klasa:\n                                                                                                    Open"
+                ]
+            },
+            {
+                "date": "6 cze 2027",
+                "name": "OTWARTE ZAWODY STRZELECKIE WOLF PACK",
+                "regulation_link": "https://portal.wzss.pl/regulation/1628",
+                "weapons": [
+                    "Karabin:\n                                                    Sportowa",
+                    "Pistolet:\n                                                    Sportowa",
+                    "Strzelba:\n                                                    Sportowa",
+                    "Klasa:\n                                                                                                    Open"
+                ]
+            },
+            {
+                "date": "11 lip 2027",
+                "name": "OTWARTE ZAWODY STRZELECKIE WOLF PACK",
+                "regulation_link": "https://portal.wzss.pl/regulation/1629",
+                "weapons": [
+                    "Karabin:\n                                                    Sportowa",
+                    "Pistolet:\n                                                    Sportowa",
+                    "Strzelba:\n                                                    Sportowa",
+                    "Klasa:\n                                                                                                    Open"
+                ]
+            },
+            {
+                "date": "12 wrz 2027",
+                "name": "OTWARTE ZAWODY STRZELECKIE WOLF PACK",
+                "regulation_link": "https://portal.wzss.pl/regulation/1630",
+                "weapons": [
+                    "Karabin:\n                                                    Sportowa",
+                    "Pistolet:\n                                                    Sportowa",
+                    "Strzelba:\n                                                    Sportowa",
+                    "Klasa:\n                                                                                                    Open"
+                ]
+            },
+            {
+                "date": "10 paź 2027",
+                "name": "OTWARTE ZAWODY STRZELECKIE WOLF PACK",
+                "regulation_link": "https://portal.wzss.pl/regulation/1631",
+                "weapons": [
+                    "Karabin:\n                                                    Sportowa",
+                    "Pistolet:\n                                                    Sportowa",
+                    "Strzelba:\n                                                    Sportowa",
+                    "Klasa:\n                                                                                                    Open"
+                ]
+            },
+            {
+                "date": "14 lis 2027",
+                "name": "OTWARTE ZAWODY STRZELECKIE WOLF PACK",
+                "regulation_link": "https://portal.wzss.pl/regulation/1632",
+                "weapons": [
+                    "Karabin:\n                                                    Sportowa",
+                    "Pistolet:\n                                                    Sportowa",
+                    "Strzelba:\n                                                    Sportowa",
+                    "Klasa:\n                                                                                                    Open"
+                ]
+            },
+            {
+                "date": "19 gru 2027",
+                "name": "OTWARTE ZAWODY STRZELECKIE WOLF PACK",
+                "regulation_link": "https://portal.wzss.pl/regulation/1633",
+                "weapons": [
+                    "Karabin:\n                                                    Sportowa",
+                    "Pistolet:\n                                                    Sportowa",
+                    "Strzelba:\n                                                    Sportowa",
+                    "Klasa:\n                                                                                                    Open"
+                ]
+            }
+        ]
     }
 ]
