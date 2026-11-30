@@ -5526,6 +5526,26 @@
         ]
     },
     {
+        "club": "CZARNY LOTOS ZŁOTNIKI",
+        "location": "KRZYWIŃ UL. STRZELECKA",
+        "latitude": null,
+        "longitude": null,
+        "website": "https://portal.wzss.pl",
+        "competitions": [
+            {
+                "date": "13 gru 2026",
+                "name": "CZARNY LOTOS WINTER CHALLENGE",
+                "regulation_link": "https://portal.wzss.pl/regulation/1634",
+                "weapons": [
+                    "Karabin:\n                                                    Sportowa",
+                    "Pistolet:\n                                                    Sportowa",
+                    "Strzelba:\n                                                    Sportowa",
+                    "Klasa:\n                                                                                                    Open"
+                ]
+            }
+        ]
+    },
+    {
         "club": "BK Wronki",
         "location": "Szklarnia 6a, Wronki",
         "latitude": null,
