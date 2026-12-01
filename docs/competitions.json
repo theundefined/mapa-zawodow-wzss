@@ -417,6 +417,126 @@
                     "Strzelba:\n                                                    Sportowa",
                     "Klasa:\n                                                                                                    Open"
                 ]
+            },
+            {
+                "date": "9 sty 2027",
+                "name": "Otwarte Zawody Strzeleckie \"ZIMA\"",
+                "weapons": [
+                    "Karabin:\n                                                    Sportowa",
+                    "Pistolet:\n                                                    Sportowa",
+                    "Strzelba:\n                                                    Sportowa",
+                    "Klasa:\n                                                                                                    Open"
+                ]
+            },
+            {
+                "date": "13 lut 2027",
+                "name": "Otwarte Zawody Strzeleckie \"Walentynkowe Celowanie\"",
+                "weapons": [
+                    "Karabin:\n                                                    Sportowa",
+                    "Pistolet:\n                                                    Sportowa",
+                    "Strzelba:\n                                                    Sportowa",
+                    "Klasa:\n                                                                                                    Open"
+                ]
+            },
+            {
+                "date": "13 mar 2027",
+                "name": "Otwarte Zawody Strzeleckie \"Wiosna\"",
+                "weapons": [
+                    "Karabin:\n                                                    Sportowa",
+                    "Pistolet:\n                                                    Sportowa",
+                    "Strzelba:\n                                                    Sportowa",
+                    "Klasa:\n                                                                                                    Open"
+                ]
+            },
+            {
+                "date": "10 kwi 2027",
+                "name": "Otwarte Zawody Strzeleckie \"Kwiecisty Świst\"",
+                "weapons": [
+                    "Karabin:\n                                                    Sportowa",
+                    "Pistolet:\n                                                    Sportowa",
+                    "Strzelba:\n                                                    Sportowa",
+                    "Klasa:\n                                                                                                    Open"
+                ]
+            },
+            {
+                "date": "15 maj 2027",
+                "name": "Otwarte Zawody Strzeleckie \"Majówkowe Strzały\"",
+                "weapons": [
+                    "Karabin:\n                                                    Sportowa",
+                    "Pistolet:\n                                                    Sportowa",
+                    "Strzelba:\n                                                    Sportowa",
+                    "Klasa:\n                                                                                                    Open"
+                ]
+            },
+            {
+                "date": "26 cze 2027",
+                "name": "Otwarte Zawody Strzeleckie \"Wakacje\"",
+                "weapons": [
+                    "Karabin:\n                                                    Sportowa",
+                    "Pistolet:\n                                                    Sportowa",
+                    "Strzelba:\n                                                    Sportowa",
+                    "Klasa:\n                                                                                                    Open"
+                ]
+            },
+            {
+                "date": "21 sie 2027",
+                "name": "Otwarte Zawody Strzeleckie \"Lato\"",
+                "weapons": [
+                    "Karabin:\n                                                    Sportowa",
+                    "Pistolet:\n                                                    Sportowa",
+                    "Strzelba:\n                                                    Sportowa",
+                    "Klasa:\n                                                                                                    Open"
+                ]
+            },
+            {
+                "date": "5 wrz 2027",
+                "name": "Puchar Wielkopolski i Jarocina",
+                "weapons": [
+                    "Karabin:\n                                                    Sportowa",
+                    "Pistolet:\n                                                    Sportowa",
+                    "Strzelba:\n                                                    Sportowa",
+                    "Klasa:\n                                                                                                    Open"
+                ]
+            },
+            {
+                "date": "18 wrz 2027",
+                "name": "Otwarte Zawody Strzeleckie \"Kampania Wrześniowa\"",
+                "weapons": [
+                    "Karabin:\n                                                    Sportowa",
+                    "Pistolet:\n                                                    Sportowa",
+                    "Strzelba:\n                                                    Sportowa",
+                    "Klasa:\n                                                                                                    Open"
+                ]
+            },
+            {
+                "date": "9 paź 2027",
+                "name": "Otwarte Zawody Strzeleckie \"Jesień\"",
+                "weapons": [
+                    "Karabin:\n                                                    Sportowa",
+                    "Pistolet:\n                                                    Sportowa",
+                    "Strzelba:\n                                                    Sportowa",
+                    "Klasa:\n                                                                                                    Open"
+                ]
+            },
+            {
+                "date": "6 lis 2027",
+                "name": "Otwarte Zawody Strzeleckie \" Andrzejkowe Strzelanie\"",
+                "weapons": [
+                    "Karabin:\n                                                    Sportowa",
+                    "Pistolet:\n                                                    Sportowa",
+                    "Strzelba:\n                                                    Sportowa",
+                    "Klasa:\n                                                                                                    Open"
+                ]
+            },
+            {
+                "date": "4 gru 2027",
+                "name": "Otwarte Zawody Strzeleckie \" Mikołajkowe Tarcze\"",
+                "weapons": [
+                    "Karabin:\n                                                    Sportowa",
+                    "Pistolet:\n                                                    Sportowa",
+                    "Strzelba:\n                                                    Sportowa",
+                    "Klasa:\n                                                                                                    Open"
+                ]
             }
         ]
     },
@@ -5927,6 +6047,31 @@
         ]
     },
     {
+        "club": "BOCK Rawicz",
+        "location": "strzelnica leśniczówka Dębno",
+        "latitude": null,
+        "longitude": null,
+        "website": "https://portal.wzss.pl",
+        "competitions": [
+            {
+                "date": "16 - 18 kwi 2027",
+                "name": "I Runda Pucharu Polski Open PZSS (strzelba)",
+                "weapons": [
+                    "Strzelba:\n                                                    Sportowa",
+                    "Klasa:\n                                                                                                    Open"
+                ]
+            },
+            {
+                "date": "1 - 3 paź 2027",
+                "name": "Finał Pucharu Polski Open PZSS (strzelba)",
+                "weapons": [
+                    "Strzelba:\n                                                    Sportowa",
+                    "Klasa:\n                                                                                                    Open"
+                ]
+            }
+        ]
+    },
+    {
         "club": "WOLF PACK Szamotuły",
         "location": "64-600 Dąbrówka Leśna, ul. Gajowa 1",
         "latitude": null,
@@ -6014,6 +6159,43 @@
                 "date": "19 gru 2027",
                 "name": "OTWARTE ZAWODY STRZELECKIE WOLF PACK",
                 "regulation_link": "https://portal.wzss.pl/regulation/1633",
+                "weapons": [
+                    "Karabin:\n                                                    Sportowa",
+                    "Pistolet:\n                                                    Sportowa",
+                    "Strzelba:\n                                                    Sportowa",
+                    "Klasa:\n                                                                                                    Open"
+                ]
+            }
+        ]
+    },
+    {
+        "club": "BOCK Rawicz",
+        "location": "strzelnica Rawicz-Sierakowo",
+        "latitude": null,
+        "longitude": null,
+        "website": "https://portal.wzss.pl",
+        "competitions": [
+            {
+                "date": "7 - 9 maj 2027",
+                "name": "II Runda Pucharu Polski Open PZSS (pistolet, karabin)",
+                "weapons": [
+                    "Karabin:\n                                                    Sportowa",
+                    "Pistolet:\n                                                    Sportowa",
+                    "Klasa:\n                                                                                                    Open"
+                ]
+            }
+        ]
+    },
+    {
+        "club": "BOCK Rawicz",
+        "location": "strzelnica Sierakowo ul. Leśna 1",
+        "latitude": null,
+        "longitude": null,
+        "website": "https://portal.wzss.pl",
+        "competitions": [
+            {
+                "date": "11 wrz 2027",
+                "name": "II Zawody o Puchar Prezesa Zarządu Tarczyński S.A. - zawody zamknięte,  tylko dla członków klubu",
                 "weapons": [
                     "Karabin:\n                                                    Sportowa",
                     "Pistolet:\n                                                    Sportowa",
