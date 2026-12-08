@@ -4244,6 +4244,46 @@
                     "Pistolet:\n                                                    Sportowa i Dynamiczna",
                     "Klasa:\n                                                                                                    Open"
                 ]
+            },
+            {
+                "date": "19 cze 2027",
+                "name": "XXIX  TURNIEJ o  BUŁAWĘ  MARSZAŁKA WLKP",
+                "regulation_link": "https://portal.wzss.pl/regulation/1655",
+                "weapons": [
+                    "Karabin:\n                                                    Sportowa",
+                    "Pistolet:\n                                                    Sportowa",
+                    "Klasa:\n                                                                                                    Open"
+                ]
+            },
+            {
+                "date": "14 sie 2027",
+                "name": "Turniej o puchar Komendanta , Stefana Smoły , Andrzeja i Tomasza Pawłowskich",
+                "regulation_link": "https://portal.wzss.pl/regulation/1656",
+                "weapons": [
+                    "Karabin:\n                                                    Sportowa",
+                    "Pistolet:\n                                                    Sportowa",
+                    "Klasa:\n                                                                                                    Open"
+                ]
+            },
+            {
+                "date": "11 wrz 2027",
+                "name": "IV  Turniej  o Ryngraf  AOP  Przyjemskiego",
+                "regulation_link": "https://portal.wzss.pl/regulation/1657",
+                "weapons": [
+                    "Karabin:\n                                                    Sportowa",
+                    "Pistolet:\n                                                    Sportowa",
+                    "Klasa:\n                                                                                                    Open"
+                ]
+            },
+            {
+                "date": "9 paź 2027",
+                "name": "Turniej o puchar :  M i L Stoińskich  ,  W i Ł  Łoza",
+                "regulation_link": "https://portal.wzss.pl/regulation/1658",
+                "weapons": [
+                    "Karabin:\n                                                    Sportowa",
+                    "Pistolet:\n                                                    Sportowa",
+                    "Klasa:\n                                                                                                    Open"
+                ]
             }
         ]
     },
@@ -5705,6 +5745,26 @@
         ]
     },
     {
+        "club": "NSS Czarnków",
+        "location": "ul. Strzelecka 9, 64-830 Margonin",
+        "latitude": null,
+        "longitude": null,
+        "website": "https://portal.wzss.pl",
+        "competitions": [
+            {
+                "date": "27 gru 2026",
+                "name": "Zawody grudniowe Margonin",
+                "regulation_link": "https://portal.wzss.pl/regulation/1654",
+                "weapons": [
+                    "Karabin:\n                                                    Sportowa",
+                    "Pistolet:\n                                                    Sportowa",
+                    "Strzelba:\n                                                    Sportowa",
+                    "Klasa:\n                                                                                                    Open\n                                                                                                    Młodzicy\n                                                                                                    Juniorzy\n                                                                                                    Jr. młodsi"
+                ]
+            }
+        ]
+    },
+    {
         "club": "GRUNWALD Poznań",
         "location": "Strzelnica WKS Grunwald, ul. Saperska 48, 61-493 Poznań",
         "latitude": null,
@@ -6072,6 +6132,25 @@
         ]
     },
     {
+        "club": "BK Rawicz",
+        "location": "Rawicz , ul. Targowa 1",
+        "latitude": null,
+        "longitude": null,
+        "website": "https://portal.wzss.pl",
+        "competitions": [
+            {
+                "date": "17 kwi 2027",
+                "name": "TURNIEJ O PUCHAR  I  STARSZEGO , W.P. Łapawów i R. Loksia",
+                "regulation_link": "https://portal.wzss.pl/regulation/1652",
+                "weapons": [
+                    "Karabin:\n                                                    Sportowa",
+                    "Pistolet:\n                                                    Sportowa",
+                    "Klasa:\n                                                                                                    Open"
+                ]
+            }
+        ]
+    },
+    {
         "club": "WOLF PACK Szamotuły",
         "location": "64-600 Dąbrówka Leśna, ul. Gajowa 1",
         "latitude": null,
@@ -6181,6 +6260,26 @@
                 "weapons": [
                     "Karabin:\n                                                    Sportowa",
                     "Pistolet:\n                                                    Sportowa",
+                    "Klasa:\n                                                                                                    Open"
+                ]
+            }
+        ]
+    },
+    {
+        "club": "BK Rawicz",
+        "location": "Strzelnica kulowa  OSiR  w Rawiczu  Sierakowie ul. Leśna",
+        "latitude": null,
+        "longitude": null,
+        "website": "https://portal.wzss.pl",
+        "competitions": [
+            {
+                "date": "22 maj 2027",
+                "name": "TURNIEJ INTEGRACYJNY  BKR - BOCK , PUCHARY J.P.T. Szwarców  I  R .Kapłona",
+                "regulation_link": "https://portal.wzss.pl/regulation/1653",
+                "weapons": [
+                    "Karabin:\n                                                    Sportowa",
+                    "Pistolet:\n                                                    Sportowa",
+                    "Strzelba:\n                                                    Sportowa",
                     "Klasa:\n                                                                                                    Open"
                 ]
             }
