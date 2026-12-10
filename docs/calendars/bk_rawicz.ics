@@ -8,7 +8,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20260620
 DTEND;VALUE=DATE:20260621
-DTSTAMP:20261209T154222Z
+DTSTAMP:20261210T172704Z
 UID:20260620-xxviii_turniej_o_bulawe_marszalka_wlkp@wzss.map
 SUMMARY:XXVIII Turniej o Buławę Marszałka Wlkp
 DESCRIPTION:Bronie: Karabin: Sportowa, Pistolet: Sportowa, Klasa: Open\nRegulamin: https://portal.wzss.pl/regulation/1484
@@ -17,7 +17,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20260815
 DTEND;VALUE=DATE:20260816
-DTSTAMP:20261209T154222Z
+DTSTAMP:20261210T172704Z
 UID:20260815-puchar_komendanta_st_smoly_a_t_pawlowskich@wzss.map
 SUMMARY:Puchar Komendanta , St. Smoły , A.T. Pawłowskich
 DESCRIPTION:Bronie: Karabin: Sportowa i Dynamiczna, Pistolet: Sportowa i Dynamiczna, Klasa: Open\nRegulamin: https://portal.wzss.pl/regulation/1528
@@ -26,7 +26,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270619
 DTEND;VALUE=DATE:20270620
-DTSTAMP:20261209T154222Z
+DTSTAMP:20261210T172704Z
 UID:20270619-xxix_turniej_o_bulawe_marszalka_wlkp@wzss.map
 SUMMARY:XXIX  TURNIEJ o  BUŁAWĘ  MARSZAŁKA WLKP
 DESCRIPTION:Bronie: Karabin: Sportowa, Pistolet: Sportowa, Klasa: Open\nRegulamin: https://portal.wzss.pl/regulation/1655
@@ -35,7 +35,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270814
 DTEND;VALUE=DATE:20270815
-DTSTAMP:20261209T154222Z
+DTSTAMP:20261210T172704Z
 UID:20270814-turniej_o_puchar_komendanta_stefana_smoly_andrzeja_i_tomasza_pawlowskich@wzss.map
 SUMMARY:Turniej o puchar Komendanta , Stefana Smoły , Andrzeja i Tomasza Pawłowskich
 DESCRIPTION:Bronie: Karabin: Sportowa, Pistolet: Sportowa, Klasa: Open\nRegulamin: https://portal.wzss.pl/regulation/1656
@@ -44,7 +44,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270911
 DTEND;VALUE=DATE:20270912
-DTSTAMP:20261209T154222Z
+DTSTAMP:20261210T172704Z
 UID:20270911-iv_turniej_o_ryngraf_aop_przyjemskiego@wzss.map
 SUMMARY:IV  Turniej  o Ryngraf  AOP  Przyjemskiego
 DESCRIPTION:Bronie: Karabin: Sportowa, Pistolet: Sportowa, Klasa: Open\nRegulamin: https://portal.wzss.pl/regulation/1657
@@ -53,7 +53,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20271009
 DTEND;VALUE=DATE:20271010
-DTSTAMP:20261209T154222Z
+DTSTAMP:20261210T172704Z
 UID:20271009-turniej_o_puchar_m_i_l_stoinskich_w_i_l_loza@wzss.map
 SUMMARY:Turniej o puchar :  M i L Stoińskich  ,  W i Ł  Łoza
 DESCRIPTION:Bronie: Karabin: Sportowa, Pistolet: Sportowa, Klasa: Open\nRegulamin: https://portal.wzss.pl/regulation/1658
@@ -62,7 +62,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20260912
 DTEND;VALUE=DATE:20260913
-DTSTAMP:20261209T154222Z
+DTSTAMP:20261210T172704Z
 UID:20260912-iii_turniej_o_ryngraf_aop_przyjemskiego@wzss.map
 SUMMARY:III Turniej o Ryngraf  AOP Przyjemskiego
 DESCRIPTION:Bronie: Karabin: Sportowa, Pistolet: Sportowa, Klasa: Open\nRegulamin: https://portal.wzss.pl/regulation/1539
@@ -71,7 +71,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261010
 DTEND;VALUE=DATE:20261011
-DTSTAMP:20261209T154222Z
+DTSTAMP:20261210T172704Z
 UID:20261010-turniej_leszka_i_marcina_stonskich_i_roberta_szymkowiaka@wzss.map
 SUMMARY:Turniej  Leszka i Marcina Stońskich i Roberta Szymkowiaka
 DESCRIPTION:Bronie: Karabin: Sportowa, Pistolet: Sportowa, Klasa:\nRegulamin: https://portal.wzss.pl/regulation/1540
@@ -80,7 +80,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
-DTSTAMP:20261209T154222Z
+DTSTAMP:20261210T172704Z
 UID:20261121-grand_prix_okregu_leszczynskiego@wzss.map
 SUMMARY:Grand Prix Okręgu Leszczyńskiego
 DESCRIPTION:Bronie: Karabin: Sportowa, Pistolet: Sportowa, Klasa: Open\nRegulamin: https://portal.wzss.pl/regulation/1611
@@ -89,7 +89,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
-DTSTAMP:20261209T154222Z
+DTSTAMP:20261210T172704Z
 UID:20270417-turniej_o_puchar_i_starszego_w_p_lapawow_i_r_loksia@wzss.map
 SUMMARY:TURNIEJ O PUCHAR  I  STARSZEGO , W.P. Łapawów i R. Loksia
 DESCRIPTION:Bronie: Karabin: Sportowa, Pistolet: Sportowa, Klasa: Open\nRegulamin: https://portal.wzss.pl/regulation/1652
@@ -98,7 +98,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270522
 DTEND;VALUE=DATE:20270523
-DTSTAMP:20261209T154222Z
+DTSTAMP:20261210T172704Z
 UID:20270522-turniej_integracyjny_bkr_bock_puchary_j_p_t_szwarcow_i_r_kaplona@wzss.map
 SUMMARY:TURNIEJ INTEGRACYJNY  BKR - BOCK , PUCHARY J.P.T. Szwarców  I  R .Kapłona
 DESCRIPTION:Bronie: Karabin: Sportowa, Pistolet: Sportowa, Strzelba: Sportowa, Klasa: Open\nRegulamin: https://portal.wzss.pl/regulation/1653
