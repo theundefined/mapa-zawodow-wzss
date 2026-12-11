@@ -6005,6 +6005,24 @@
         ]
     },
     {
+        "club": "PERUN Luboń",
+        "location": "Cieśle Centrum Strzeleckie Perun",
+        "latitude": null,
+        "longitude": null,
+        "website": "https://portal.wzss.pl",
+        "competitions": [
+            {
+                "date": "23 sty 2027",
+                "name": "KARABINOWY PUCHAR PREZESA PERUN 2027 #1",
+                "regulation_link": "https://portal.wzss.pl/regulation/1662",
+                "weapons": [
+                    "Karabin:\n                                                    Sportowa",
+                    "Klasa:"
+                ]
+            }
+        ]
+    },
+    {
         "club": "BOCK Rawicz",
         "location": "Strzelnica OSiR w Rawiczu",
         "latitude": null,
