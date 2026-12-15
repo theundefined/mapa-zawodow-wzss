@@ -1253,6 +1253,50 @@
                     "Strzelba:\n                                                    Sportowa",
                     "Klasa:\n                                                                                                    Open"
                 ]
+            },
+            {
+                "date": "6 mar 2027",
+                "name": "Otwarte Zawody Klubowe #1 Zaliczeniowe",
+                "regulation_link": "https://portal.wzss.pl/regulation/1677",
+                "weapons": [
+                    "Karabin:\n                                                    Sportowa",
+                    "Pistolet:\n                                                    Sportowa",
+                    "Strzelba:\n                                                    Sportowa",
+                    "Klasa:\n                                                                                                    Open"
+                ]
+            },
+            {
+                "date": "5 cze 2027",
+                "name": "Otwarte Zawody Klubowe #2 Zaliczeniowe",
+                "regulation_link": "https://portal.wzss.pl/regulation/1678",
+                "weapons": [
+                    "Karabin:\n                                                    Sportowa",
+                    "Pistolet:\n                                                    Sportowa",
+                    "Strzelba:\n                                                    Sportowa",
+                    "Klasa:\n                                                                                                    Open"
+                ]
+            },
+            {
+                "date": "11 wrz 2027",
+                "name": "Otwarte Zawody Klubowe #3 Zaliczeniowe",
+                "regulation_link": "https://portal.wzss.pl/regulation/1679",
+                "weapons": [
+                    "Karabin:\n                                                    Sportowa",
+                    "Pistolet:\n                                                    Sportowa",
+                    "Strzelba:\n                                                    Sportowa",
+                    "Klasa:\n                                                                                                    Open"
+                ]
+            },
+            {
+                "date": "6 lis 2027",
+                "name": "Otwarte Zawody Klubowe #4 Zaliczeniowe",
+                "regulation_link": "https://portal.wzss.pl/regulation/1680",
+                "weapons": [
+                    "Karabin:\n                                                    Sportowa",
+                    "Pistolet:\n                                                    Sportowa",
+                    "Strzelba:\n                                                    Sportowa",
+                    "Klasa:\n                                                                                                    Open"
+                ]
             }
         ]
     },
@@ -6027,7 +6071,106 @@
                 "regulation_link": "https://portal.wzss.pl/regulation/1662",
                 "weapons": [
                     "Karabin:\n                                                    Sportowa",
-                    "Klasa:"
+                    "Klasa:\n                                                                                                    Open"
+                ]
+            },
+            {
+                "date": "6 lut 2027",
+                "name": "KARABINOWY PUCHAR PREZESA PERUN 2027  Runda # 2",
+                "regulation_link": "https://portal.wzss.pl/regulation/1666",
+                "weapons": [
+                    "Karabin:\n                                                    Sportowa",
+                    "Klasa:\n                                                                                                    Open"
+                ]
+            },
+            {
+                "date": "20 mar 2027",
+                "name": "KARABINOWY PUCHAR PREZESA PERUN 2027  Runda # 3",
+                "regulation_link": "https://portal.wzss.pl/regulation/1667",
+                "weapons": [
+                    "Karabin:\n                                                    Sportowa",
+                    "Klasa:\n                                                                                                    Open"
+                ]
+            },
+            {
+                "date": "17 kwi 2027",
+                "name": "KARABINOWY PUCHAR PREZESA PERUN 2027  Runda # 4",
+                "regulation_link": "https://portal.wzss.pl/regulation/1668",
+                "weapons": [
+                    "Karabin:\n                                                    Sportowa",
+                    "Klasa:\n                                                                                                    Open"
+                ]
+            },
+            {
+                "date": "9 maj 2027",
+                "name": "KARABINOWY PUCHAR PREZESA PERUN 2027  Runda # 5",
+                "regulation_link": "https://portal.wzss.pl/regulation/1669",
+                "weapons": [
+                    "Karabin:\n                                                    Sportowa",
+                    "Klasa:\n                                                                                                    Open"
+                ]
+            },
+            {
+                "date": "26 cze 2027",
+                "name": "KARABINOWY PUCHAR PREZESA PERUN 2027  Runda # 6",
+                "regulation_link": "https://portal.wzss.pl/regulation/1670",
+                "weapons": [
+                    "Karabin:\n                                                    Sportowa",
+                    "Klasa:\n                                                                                                    Open"
+                ]
+            },
+            {
+                "date": "24 lip 2027",
+                "name": "KARABINOWY PUCHAR PREZESA PERUN 2027  Runda # 7",
+                "regulation_link": "https://portal.wzss.pl/regulation/1671",
+                "weapons": [
+                    "Karabin:\n                                                    Sportowa",
+                    "Klasa:\n                                                                                                    Open"
+                ]
+            },
+            {
+                "date": "21 sie 2027",
+                "name": "KARABINOWY PUCHAR PREZESA PERUN 2027  Runda # 8",
+                "regulation_link": "https://portal.wzss.pl/regulation/1672",
+                "weapons": [
+                    "Karabin:\n                                                    Sportowa",
+                    "Klasa:\n                                                                                                    Open"
+                ]
+            },
+            {
+                "date": "18 wrz 2027",
+                "name": "KARABINOWY PUCHAR PREZESA PERUN 2027  Runda # 9",
+                "regulation_link": "https://portal.wzss.pl/regulation/1673",
+                "weapons": [
+                    "Karabin:\n                                                    Sportowa",
+                    "Klasa:\n                                                                                                    Open"
+                ]
+            },
+            {
+                "date": "30 paź 2027",
+                "name": "KARABINOWY PUCHAR PREZESA PERUN 2027  Runda # 10",
+                "regulation_link": "https://portal.wzss.pl/regulation/1674",
+                "weapons": [
+                    "Karabin:\n                                                    Sportowa",
+                    "Klasa:\n                                                                                                    Open"
+                ]
+            },
+            {
+                "date": "13 lis 2027",
+                "name": "KARABINOWY PUCHAR PREZESA PERUN 2027  Runda # 11",
+                "regulation_link": "https://portal.wzss.pl/regulation/1675",
+                "weapons": [
+                    "Karabin:\n                                                    Sportowa",
+                    "Klasa:\n                                                                                                    Open"
+                ]
+            },
+            {
+                "date": "18 gru 2027",
+                "name": "KARABINOWY PUCHAR PREZESA PERUN 2027  Runda # 12:: FINAŁ",
+                "regulation_link": "https://portal.wzss.pl/regulation/1676",
+                "weapons": [
+                    "Karabin:\n                                                    Sportowa",
+                    "Klasa:\n                                                                                                    Open"
                 ]
             }
         ]

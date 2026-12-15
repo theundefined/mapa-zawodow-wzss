@@ -8,7 +8,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20260221
 DTEND;VALUE=DATE:20260222
-DTSTAMP:20261214T180957Z
+DTSTAMP:20261215T222155Z
 UID:20260221-otwarte_zawody_klubowe_1@wzss.map
 SUMMARY:Otwarte Zawody Klubowe #1
 DESCRIPTION:Bronie: Karabin: Sportowa, Pistolet: Sportowa, Strzelba: Sportowa, Klasa: Open\nRegulamin: https://portal.wzss.pl/regulation/1154
@@ -17,7 +17,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20260327
 DTEND;VALUE=DATE:20260329
-DTSTAMP:20261214T180957Z
+DTSTAMP:20261215T222155Z
 UID:20260327-zawody_w_strone_slonca_wg_steel_challenge_1@wzss.map
 SUMMARY:Zawody "W stronę słońca" wg Steel Challenge #1
 DESCRIPTION:Bronie: Karabin: Dynamiczna, Pistolet: Dynamiczna, Klasa: Open\nRegulamin: https://portal.wzss.pl/regulation/1157
@@ -26,7 +26,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20260424
 DTEND;VALUE=DATE:20260426
-DTSTAMP:20261214T180957Z
+DTSTAMP:20261215T222155Z
 UID:20260424-zawody_w_strone_slonca_wg_steel_challenge_2@wzss.map
 SUMMARY:Zawody "W stronę słońca" wg Steel Challenge #2
 DESCRIPTION:Bronie: Karabin: Dynamiczna, Pistolet: Dynamiczna, Klasa: Open\nRegulamin: https://portal.wzss.pl/regulation/1170
@@ -35,7 +35,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20260612
 DTEND;VALUE=DATE:20260614
-DTSTAMP:20261214T180957Z
+DTSTAMP:20261215T222155Z
 UID:20260612-zawody_w_strone_slonca_wg_steel_challenge_3@wzss.map
 SUMMARY:Zawody "W stronę słońca" wg Steel Challenge #3
 DESCRIPTION:Bronie: Karabin: Dynamiczna, Pistolet: Dynamiczna, Klasa: Open\nRegulamin: https://portal.wzss.pl/regulation/1171
@@ -44,7 +44,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20260904
 DTEND;VALUE=DATE:20260906
-DTSTAMP:20261214T180957Z
+DTSTAMP:20261215T222155Z
 UID:20260904-zawody_w_strone_slonca_wg_steel_challenge_4@wzss.map
 SUMMARY:Zawody "W stronę słońca" wg Steel Challenge #4
 DESCRIPTION:Bronie: Karabin: Dynamiczna, Pistolet: Dynamiczna, Klasa: Open\nRegulamin: https://portal.wzss.pl/regulation/1172
@@ -53,7 +53,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20260919
 DTEND;VALUE=DATE:20260920
-DTSTAMP:20261214T180957Z
+DTSTAMP:20261215T222155Z
 UID:20260919-otwarte_zawody_klubowe_2@wzss.map
 SUMMARY:Otwarte Zawody Klubowe #2
 DESCRIPTION:Bronie: Karabin: Sportowa, Pistolet: Sportowa, Strzelba: Sportowa, Klasa: Open\nRegulamin: https://portal.wzss.pl/regulation/1155
@@ -62,7 +62,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261016
 DTEND;VALUE=DATE:20261018
-DTSTAMP:20261214T180957Z
+DTSTAMP:20261215T222155Z
 UID:20261016-zawody_w_strone_slonca_wg_steel_challenge_5_final@wzss.map
 SUMMARY:Zawody "W stronę słońca" wg Steel Challenge #5 FINAŁ
 DESCRIPTION:Bronie: Karabin: Dynamiczna, Pistolet: Dynamiczna, Klasa: Open\nRegulamin: https://portal.wzss.pl/regulation/1174
@@ -71,16 +71,52 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
-DTSTAMP:20261214T180957Z
+DTSTAMP:20261215T222155Z
 UID:20261128-otwarte_zawody_klubowe_3@wzss.map
 SUMMARY:Otwarte Zawody Klubowe #3
 DESCRIPTION:Bronie: Karabin: Sportowa, Pistolet: Sportowa, Strzelba: Sportowa, Klasa: Open\nRegulamin: https://portal.wzss.pl/regulation/1156
 LOCATION:Centrum Strzeleckie PERUN- Strzelnica Cieśle
 END:VEVENT
 BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270306
+DTEND;VALUE=DATE:20270307
+DTSTAMP:20261215T222155Z
+UID:20270306-otwarte_zawody_klubowe_1_zaliczeniowe@wzss.map
+SUMMARY:Otwarte Zawody Klubowe #1 Zaliczeniowe
+DESCRIPTION:Bronie: Karabin: Sportowa, Pistolet: Sportowa, Strzelba: Sportowa, Klasa: Open\nRegulamin: https://portal.wzss.pl/regulation/1677
+LOCATION:Centrum Strzeleckie PERUN- Strzelnica Cieśle
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20270606
+DTSTAMP:20261215T222155Z
+UID:20270605-otwarte_zawody_klubowe_2_zaliczeniowe@wzss.map
+SUMMARY:Otwarte Zawody Klubowe #2 Zaliczeniowe
+DESCRIPTION:Bronie: Karabin: Sportowa, Pistolet: Sportowa, Strzelba: Sportowa, Klasa: Open\nRegulamin: https://portal.wzss.pl/regulation/1678
+LOCATION:Centrum Strzeleckie PERUN- Strzelnica Cieśle
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270911
+DTEND;VALUE=DATE:20270912
+DTSTAMP:20261215T222155Z
+UID:20270911-otwarte_zawody_klubowe_3_zaliczeniowe@wzss.map
+SUMMARY:Otwarte Zawody Klubowe #3 Zaliczeniowe
+DESCRIPTION:Bronie: Karabin: Sportowa, Pistolet: Sportowa, Strzelba: Sportowa, Klasa: Open\nRegulamin: https://portal.wzss.pl/regulation/1679
+LOCATION:Centrum Strzeleckie PERUN- Strzelnica Cieśle
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20271106
+DTEND;VALUE=DATE:20271107
+DTSTAMP:20261215T222155Z
+UID:20271106-otwarte_zawody_klubowe_4_zaliczeniowe@wzss.map
+SUMMARY:Otwarte Zawody Klubowe #4 Zaliczeniowe
+DESCRIPTION:Bronie: Karabin: Sportowa, Pistolet: Sportowa, Strzelba: Sportowa, Klasa: Open\nRegulamin: https://portal.wzss.pl/regulation/1680
+LOCATION:Centrum Strzeleckie PERUN- Strzelnica Cieśle
+END:VEVENT
+BEGIN:VEVENT
 DTSTART;VALUE=DATE:20260522
 DTEND;VALUE=DATE:20260524
-DTSTAMP:20261214T180957Z
+DTSTAMP:20261215T222155Z
 UID:20260522-zawody_ipsc_li_1@wzss.map
 SUMMARY:Zawody IPSC LI #1
 DESCRIPTION:Bronie: Karabin: Dynamiczna, Pistolet: Dynamiczna, Klasa:\nRegulamin: https://portal.wzss.pl/regulation/1443
@@ -89,10 +125,109 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270123
 DTEND;VALUE=DATE:20270124
-DTSTAMP:20261214T180957Z
+DTSTAMP:20261215T222155Z
 UID:20270123-karabinowy_puchar_prezesa_perun_2027_1@wzss.map
 SUMMARY:KARABINOWY PUCHAR PREZESA PERUN 2027 #1
-DESCRIPTION:Bronie: Karabin: Sportowa, Klasa:\nRegulamin: https://portal.wzss.pl/regulation/1662
+DESCRIPTION:Bronie: Karabin: Sportowa, Klasa: Open\nRegulamin: https://portal.wzss.pl/regulation/1662
+LOCATION:Centrum Strzeleckie PERUN- Strzelnica Cieśle
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270206
+DTEND;VALUE=DATE:20270207
+DTSTAMP:20261215T222155Z
+UID:20270206-karabinowy_puchar_prezesa_perun_2027_runda_2@wzss.map
+SUMMARY:KARABINOWY PUCHAR PREZESA PERUN 2027  Runda # 2
+DESCRIPTION:Bronie: Karabin: Sportowa, Klasa: Open\nRegulamin: https://portal.wzss.pl/regulation/1666
+LOCATION:Centrum Strzeleckie PERUN- Strzelnica Cieśle
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270320
+DTEND;VALUE=DATE:20270321
+DTSTAMP:20261215T222155Z
+UID:20270320-karabinowy_puchar_prezesa_perun_2027_runda_3@wzss.map
+SUMMARY:KARABINOWY PUCHAR PREZESA PERUN 2027  Runda # 3
+DESCRIPTION:Bronie: Karabin: Sportowa, Klasa: Open\nRegulamin: https://portal.wzss.pl/regulation/1667
+LOCATION:Centrum Strzeleckie PERUN- Strzelnica Cieśle
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270417
+DTEND;VALUE=DATE:20270418
+DTSTAMP:20261215T222155Z
+UID:20270417-karabinowy_puchar_prezesa_perun_2027_runda_4@wzss.map
+SUMMARY:KARABINOWY PUCHAR PREZESA PERUN 2027  Runda # 4
+DESCRIPTION:Bronie: Karabin: Sportowa, Klasa: Open\nRegulamin: https://portal.wzss.pl/regulation/1668
+LOCATION:Centrum Strzeleckie PERUN- Strzelnica Cieśle
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270509
+DTEND;VALUE=DATE:20270510
+DTSTAMP:20261215T222155Z
+UID:20270509-karabinowy_puchar_prezesa_perun_2027_runda_5@wzss.map
+SUMMARY:KARABINOWY PUCHAR PREZESA PERUN 2027  Runda # 5
+DESCRIPTION:Bronie: Karabin: Sportowa, Klasa: Open\nRegulamin: https://portal.wzss.pl/regulation/1669
+LOCATION:Centrum Strzeleckie PERUN- Strzelnica Cieśle
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270626
+DTEND;VALUE=DATE:20270627
+DTSTAMP:20261215T222155Z
+UID:20270626-karabinowy_puchar_prezesa_perun_2027_runda_6@wzss.map
+SUMMARY:KARABINOWY PUCHAR PREZESA PERUN 2027  Runda # 6
+DESCRIPTION:Bronie: Karabin: Sportowa, Klasa: Open\nRegulamin: https://portal.wzss.pl/regulation/1670
+LOCATION:Centrum Strzeleckie PERUN- Strzelnica Cieśle
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270724
+DTEND;VALUE=DATE:20270725
+DTSTAMP:20261215T222155Z
+UID:20270724-karabinowy_puchar_prezesa_perun_2027_runda_7@wzss.map
+SUMMARY:KARABINOWY PUCHAR PREZESA PERUN 2027  Runda # 7
+DESCRIPTION:Bronie: Karabin: Sportowa, Klasa: Open\nRegulamin: https://portal.wzss.pl/regulation/1671
+LOCATION:Centrum Strzeleckie PERUN- Strzelnica Cieśle
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270821
+DTEND;VALUE=DATE:20270822
+DTSTAMP:20261215T222155Z
+UID:20270821-karabinowy_puchar_prezesa_perun_2027_runda_8@wzss.map
+SUMMARY:KARABINOWY PUCHAR PREZESA PERUN 2027  Runda # 8
+DESCRIPTION:Bronie: Karabin: Sportowa, Klasa: Open\nRegulamin: https://portal.wzss.pl/regulation/1672
+LOCATION:Centrum Strzeleckie PERUN- Strzelnica Cieśle
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270918
+DTEND;VALUE=DATE:20270919
+DTSTAMP:20261215T222155Z
+UID:20270918-karabinowy_puchar_prezesa_perun_2027_runda_9@wzss.map
+SUMMARY:KARABINOWY PUCHAR PREZESA PERUN 2027  Runda # 9
+DESCRIPTION:Bronie: Karabin: Sportowa, Klasa: Open\nRegulamin: https://portal.wzss.pl/regulation/1673
+LOCATION:Centrum Strzeleckie PERUN- Strzelnica Cieśle
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20271030
+DTEND;VALUE=DATE:20271031
+DTSTAMP:20261215T222155Z
+UID:20271030-karabinowy_puchar_prezesa_perun_2027_runda_10@wzss.map
+SUMMARY:KARABINOWY PUCHAR PREZESA PERUN 2027  Runda # 10
+DESCRIPTION:Bronie: Karabin: Sportowa, Klasa: Open\nRegulamin: https://portal.wzss.pl/regulation/1674
+LOCATION:Centrum Strzeleckie PERUN- Strzelnica Cieśle
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20271113
+DTEND;VALUE=DATE:20271114
+DTSTAMP:20261215T222155Z
+UID:20271113-karabinowy_puchar_prezesa_perun_2027_runda_11@wzss.map
+SUMMARY:KARABINOWY PUCHAR PREZESA PERUN 2027  Runda # 11
+DESCRIPTION:Bronie: Karabin: Sportowa, Klasa: Open\nRegulamin: https://portal.wzss.pl/regulation/1675
+LOCATION:Centrum Strzeleckie PERUN- Strzelnica Cieśle
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20271218
+DTEND;VALUE=DATE:20271219
+DTSTAMP:20261215T222155Z
+UID:20271218-karabinowy_puchar_prezesa_perun_2027_runda_12_final@wzss.map
+SUMMARY:KARABINOWY PUCHAR PREZESA PERUN 2027  Runda # 12:: FINAŁ
+DESCRIPTION:Bronie: Karabin: Sportowa, Klasa: Open\nRegulamin: https://portal.wzss.pl/regulation/1676
 LOCATION:Centrum Strzeleckie PERUN- Strzelnica Cieśle
 END:VEVENT
 END:VCALENDAR
