@@ -2539,6 +2539,15 @@
                     "Strzelba:\n                                                    Dynamiczna",
                     "Klasa:"
                 ]
+            },
+            {
+                "date": "12 - 14 lut 2027",
+                "name": "IV EDYCJA POZNAŃ FIVE STEEL O PUCHAR PREZESA WIELKOPOLSKIEGO ZWIĄZKU STRZELECTWA SPORTOWEGO",
+                "weapons": [
+                    "Karabin:\n                                                    Dynamiczna",
+                    "Pistolet:\n                                                    Dynamiczna",
+                    "Klasa:"
+                ]
             }
         ]
     },
@@ -6054,6 +6063,43 @@
                     "Karabin:\n                                                    Sportowa",
                     "Pistolet:\n                                                    Sportowa",
                     "Klasa:\n                                                                                                    Open"
+                ]
+            }
+        ]
+    },
+    {
+        "club": "NSS Czarnków",
+        "location": "Strzelnica KBS Margonin ul. Strzelecka 9, 64-830 Margonin",
+        "latitude": null,
+        "longitude": null,
+        "website": "https://portal.wzss.pl",
+        "competitions": [
+            {
+                "date": "9 sty 2027",
+                "name": "Zawody Styczniowe",
+                "weapons": [
+                    "Karabin:\n                                                    Sportowa",
+                    "Pistolet:\n                                                    Sportowa",
+                    "Strzelba:\n                                                    Sportowa",
+                    "Klasa:\n                                                                                                    Open"
+                ]
+            }
+        ]
+    },
+    {
+        "club": "TARCZA Poznań",
+        "location": "Strzelnica NITRO Mościenica os. Lipowe 16+",
+        "latitude": null,
+        "longitude": null,
+        "website": "https://portal.wzss.pl",
+        "competitions": [
+            {
+                "date": "15 - 17 sty 2027",
+                "name": "III EDYCJA POZNAŃ FIVE STEEL O PUCHAR PREZESA WIELKOPOLSKIEGO ZWIĄZKU SPOROWEGO",
+                "weapons": [
+                    "Karabin:\n                                                    Dynamiczna",
+                    "Pistolet:\n                                                    Dynamiczna",
+                    "Klasa:"
                 ]
             }
         ]
