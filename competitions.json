@@ -1441,6 +1441,51 @@
                     "Pistolet:\n                                                    Sportowa",
                     "Klasa:\n                                                                                                    Open\n                                                                                                    Młodzicy"
                 ]
+            },
+            {
+                "date": "10 sty 2027",
+                "name": "O Szable Generała J.H Dąbrowskiego",
+                "weapons": [
+                    "Karabin:\n                                                    Sportowa",
+                    "Pistolet:\n                                                    Sportowa",
+                    "Klasa:\n                                                                                                    Open"
+                ]
+            },
+            {
+                "date": "22 lut 2027",
+                "name": "82 Rocznica Wyzwolenia Śmigla",
+                "weapons": [
+                    "Karabin:\n                                                    Sportowa",
+                    "Pistolet:\n                                                    Sportowa",
+                    "Klasa:\n                                                                                                    Open"
+                ]
+            },
+            {
+                "date": "14 mar 2027",
+                "name": "Turniej Wiosenny",
+                "weapons": [
+                    "Karabin:\n                                                    Sportowa",
+                    "Pistolet:\n                                                    Sportowa",
+                    "Klasa:\n                                                                                                    Open"
+                ]
+            },
+            {
+                "date": "17 kwi 2027",
+                "name": "35 Rocznica Reaktywacji KBS Śmigiel",
+                "weapons": [
+                    "Karabin:\n                                                    Sportowa",
+                    "Pistolet:\n                                                    Sportowa",
+                    "Klasa:\n                                                                                                    Open"
+                ]
+            },
+            {
+                "date": "24 paź 2027",
+                "name": "Memoriał KBS Śmigiel",
+                "weapons": [
+                    "Karabin:\n                                                    Sportowa",
+                    "Pistolet:\n                                                    Sportowa",
+                    "Klasa:\n                                                                                                    Open"
+                ]
             }
         ]
     },
