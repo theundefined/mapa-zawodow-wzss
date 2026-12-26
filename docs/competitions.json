@@ -419,16 +419,6 @@
                 ]
             },
             {
-                "date": "9 sty 2027",
-                "name": "Otwarte Zawody Strzeleckie \"ZIMA\"",
-                "weapons": [
-                    "Karabin:\n                                                    Sportowa",
-                    "Pistolet:\n                                                    Sportowa",
-                    "Strzelba:\n                                                    Sportowa",
-                    "Klasa:\n                                                                                                    Open"
-                ]
-            },
-            {
                 "date": "13 lut 2027",
                 "name": "Otwarte Zawody Strzeleckie \"Walentynkowe Celowanie\"",
                 "weapons": [
@@ -6107,25 +6097,6 @@
                 "weapons": [
                     "Karabin:\n                                                    Sportowa",
                     "Pistolet:\n                                                    Sportowa",
-                    "Klasa:\n                                                                                                    Open"
-                ]
-            }
-        ]
-    },
-    {
-        "club": "NSS Czarnków",
-        "location": "Strzelnica KBS Margonin ul. Strzelecka 9, 64-830 Margonin",
-        "latitude": null,
-        "longitude": null,
-        "website": "https://portal.wzss.pl",
-        "competitions": [
-            {
-                "date": "9 sty 2027",
-                "name": "Zawody Styczniowe",
-                "weapons": [
-                    "Karabin:\n                                                    Sportowa",
-                    "Pistolet:\n                                                    Sportowa",
-                    "Strzelba:\n                                                    Sportowa",
                     "Klasa:\n                                                                                                    Open"
                 ]
             }
