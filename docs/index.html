@@ -242,35 +242,68 @@
     const markers = L.layerGroup().addTo(map);
     let userLocationMarker;
 
+    // <helpers> (czyste funkcje, testowane w tests/page.test.mjs)
     const months = {'sty': 0, 'lut': 1, 'mar': 2, 'kwi': 3, 'maj': 4, 'cze': 5, 'lip': 6, 'sie': 7, 'wrz': 8, 'paź': 9, 'lis': 10, 'gru': 11};
 
-    // Robust date parser
-    function parseDate(dateStr) {
-        if (!dateStr) return null;
-        
-        // Find year
-        const yearMatch = dateStr.match(/(\d{4})/);
-        const year = yearMatch ? parseInt(yearMatch[0], 10) : new Date().getFullYear();
-        
-        // Find month
-        let month = -1;
-        const lowerDate = dateStr.toLowerCase();
-        for (const m in months) {
-            if (lowerDate.includes(m)) {
-                month = months[m];
-                break;
-            }
-        }
-        
-        // Find day (first number)
-        const dayMatch = dateStr.match(/^(\d+)/);
-        const day = dayMatch ? parseInt(dayMatch[0], 10) : 1;
-        
-        if (month > -1) {
-            return new Date(year, month, day);
-        }
-        return null;
+    // "10 sty 2026", "27 - 28 lut 2026", "27 lut - 1 mar 2026", "31 gru - 2 sty 2027"
+    function parseDateRange(dateStr) {
+        const m = (dateStr || '').match(/^\s*(\d{1,2})(?:\s*(\p{L}+))?(?:\s+(\d{4}))?(?:\s*[-–]\s*(\d{1,2})(?:\s*(\p{L}+))?(?:\s+(\d{4}))?)?/u);
+        if (!m) return null;
+        const [, day1, month1, year1, day2, month2, year2] = m;
+        const startMonth = months[(month1 || month2 || '').slice(0, 3).toLowerCase()];
+        const endMonth = months[(month2 || month1 || '').slice(0, 3).toLowerCase()];
+        if (startMonth === undefined || endMonth === undefined) return null;
+        const endYear = Number(year2 || year1 || new Date().getFullYear());
+        const startYear = year1 ? Number(year1) : (startMonth > endMonth ? endYear - 1 : endYear);
+        return {
+            start: new Date(startYear, startMonth, Number(day1)),
+            end: new Date(endYear, endMonth, Number(day2 || day1))
+        };
     }
+
+    // Zawody trwające i przyszłe, od najwcześniejszych
+    function upcomingCompetitions(competitions, today) {
+        return competitions
+            .map(c => ({...c, range: parseDateRange(c.date)}))
+            .filter(c => c.range && c.range.end >= today)
+            .sort((a, b) => a.range.start - b.range.start);
+    }
+
+    // Czy zawody zachodzą na wybrany zakres (każdy koniec zakresu jest opcjonalny)
+    function overlaps(dateStr, startDate, endDate) {
+        const range = parseDateRange(dateStr);
+        if (!range) return false;
+        return (!startDate || range.end >= startDate) && (!endDate || range.start <= endDate);
+    }
+
+    // YYYY-MM-DD w czasie lokalnym (toISOString() przesuwa północ na poprzedni dzień)
+    function formatLocalDate(d) {
+        const pad = n => String(n).padStart(2, '0');
+        return `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`;
+    }
+
+    function dateRangeFor(range, today) {
+        const y = today.getFullYear(), m = today.getMonth(), d = today.getDate();
+        const bounds = {
+            next7days: [today, new Date(y, m, d + 7)],
+            next14days: [today, new Date(y, m, d + 14)],
+            currentMonth: [new Date(y, m, 1), new Date(y, m + 1, 0)],
+            nextMonth: [new Date(y, m + 1, 1), new Date(y, m + 2, 0)],
+            fullYear: [new Date(y, 0, 1), new Date(y, 11, 31)]
+        }[range];
+        return bounds.map(formatLocalDate);
+    }
+
+    // Dane pochodzą ze scrapowanej strony, więc nie trafiają do HTML bez escapowania
+    function escapeHtml(text) {
+        return String(text ?? '').replace(/[&<>"']/g, ch =>
+            ({'&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;'}[ch]));
+    }
+
+    function safeUrl(url) {
+        return /^https?:\/\//i.test(url || '') ? escapeHtml(url) : '';
+    }
+    // </helpers>
 
     // Parse date for iCal (handling ranges roughly by taking the start)
     function generateSlug(text) {
@@ -309,8 +342,8 @@
             
             // Cell 1: Club
             const cellClub = document.createElement('td');
-            let clubHtml = `<strong>${loc.club}</strong><br><small>${loc.location || ''}</small>`;
-            if (loc.website) clubHtml += `<br><a href="${loc.website}" target="_blank">Strona WWW</a>`;
+            let clubHtml = `<strong>${escapeHtml(loc.club)}</strong><br><small>${escapeHtml(loc.location)}</small>`;
+            if (safeUrl(loc.website)) clubHtml += `<br><a href="${safeUrl(loc.website)}" target="_blank">Strona WWW</a>`;
             cellClub.innerHTML = clubHtml;
             
             // Cell 2: Nearest competition
@@ -318,15 +351,11 @@
             const today = new Date();
             today.setHours(0,0,0,0);
             
-            // Parse dates and sort
-            const upcoming = loc.competitions
-                .map(c => ({...c, parsedDate: parseDate(c.date)}))
-                .filter(c => c.parsedDate && c.parsedDate >= today)
-                .sort((a, b) => a.parsedDate - b.parsedDate);
+            const upcoming = upcomingCompetitions(loc.competitions, today);
             
             if (upcoming.length > 0) {
                 const next = upcoming[0];
-                cellNext.innerHTML = `<strong>${next.parsedDate.toLocaleDateString()}</strong><br>${next.name}`;
+                cellNext.innerHTML = `<strong>${next.range.start.toLocaleDateString()}</strong><br>${escapeHtml(next.name)}`;
             } else {
                 cellNext.innerHTML = '<span style="color: #999;">Brak nadchodzących zawodów w tym roku</span>';
             }
@@ -376,26 +405,22 @@
         markers.clearLayers();
         filteredLocations.forEach(loc => {
             if (loc.latitude && loc.longitude) {
-                let popupContent = `<b>${loc.club}</b><br>${loc.location}<br>`;
-                if (loc.website) {
-                    popupContent += `<a href="${loc.website}" target="_blank">Strona klubu</a><br>`;
+                let popupContent = `<b>${escapeHtml(loc.club)}</b><br>${escapeHtml(loc.location)}<br>`;
+                if (safeUrl(loc.website)) {
+                    popupContent += `<a href="${safeUrl(loc.website)}" target="_blank">Strona klubu</a><br>`;
                 }
                 popupContent += `<hr>`;
                 
                 // Show up to 3 upcoming competitions in popup
                 const today = new Date();
                 today.setHours(0,0,0,0);
-                const upcoming = loc.competitions
-                    .map(c => ({...c, parsedDate: parseDate(c.date)}))
-                    .filter(c => c.parsedDate && c.parsedDate >= today)
-                    .sort((a, b) => a.parsedDate - b.parsedDate)
-                    .slice(0, 3);
+                const upcoming = upcomingCompetitions(loc.competitions, today).slice(0, 3);
 
                 if(upcoming.length > 0) {
                     upcoming.forEach(comp => {
-                        popupContent += `<b>${comp.name}</b><br><i>${comp.date}</i><br>`;
-                        if(comp.regulation_link) {
-                            popupContent += `<a href="${comp.regulation_link}" target="_blank">Regulamin</a><br>`;
+                        popupContent += `<b>${escapeHtml(comp.name)}</b><br><i>${escapeHtml(comp.date)}</i><br>`;
+                        if(safeUrl(comp.regulation_link)) {
+                            popupContent += `<a href="${safeUrl(comp.regulation_link)}" target="_blank">Regulamin</a><br>`;
                         }
                     });
                 } else {
@@ -437,14 +462,7 @@
             // Date filter (if any date is set)
             if (!startDate && !endDate) return true;
 
-            return loc.competitions.some(comp => {
-                const compDate = parseDate(comp.date);
-                if (!compDate) return false;
-                if (startDate && endDate) return compDate >= startDate && compDate <= endDate;
-                if (startDate) return compDate >= startDate;
-                if (endDate) return compDate <= endDate;
-                return false;
-            });
+            return loc.competitions.some(comp => overlaps(comp.date, startDate, endDate));
         });
         displayLocations(filteredLocations);
     }
@@ -478,33 +496,9 @@
     }
     
     function setDateRange(range) {
-        const today = new Date();
-        let firstDay, lastDay;
-
-        switch (range) {
-            case 'next7days':
-                firstDay = today;
-                lastDay = new Date(today.getTime() + 7 * 24 * 60 * 60 * 1000);
-                break;
-            case 'next14days':
-                firstDay = today;
-                lastDay = new Date(today.getTime() + 14 * 24 * 60 * 60 * 1000);
-                break;
-            case 'currentMonth':
-                firstDay = new Date(today.getFullYear(), today.getMonth(), 1);
-                lastDay = new Date(today.getFullYear(), today.getMonth() + 1, 0);
-                break;
-            case 'nextMonth':
-                firstDay = new Date(today.getFullYear(), today.getMonth() + 1, 1);
-                lastDay = new Date(today.getFullYear(), today.getMonth() + 2, 0);
-                break;
-            case 'fullYear':
-                firstDay = new Date(today.getFullYear(), 0, 1);
-                lastDay = new Date(today.getFullYear(), 11, 31);
-                break;
-        }
-        document.getElementById('start-date').value = firstDay.toISOString().split('T')[0];
-        document.getElementById('end-date').value = lastDay.toISOString().split('T')[0];
+        const [first, last] = dateRangeFor(range, new Date());
+        document.getElementById('start-date').value = first;
+        document.getElementById('end-date').value = last;
         applyFilters();
     }
 
