@@ -562,7 +562,6 @@
             {
                 "date": "10 sty 2027",
                 "name": "Zawody Sejmowe",
-                "regulation_link": "https://portal.wzss.pl/regulation/1606",
                 "weapons": [
                     "Karabin:\n                                                    Sportowa",
                     "Pistolet:\n                                                    Sportowa",
@@ -1435,6 +1434,7 @@
             {
                 "date": "10 sty 2027",
                 "name": "O Szable Generała J.H Dąbrowskiego",
+                "regulation_link": "https://portal.wzss.pl/regulation/1689",
                 "weapons": [
                     "Karabin:\n                                                    Sportowa",
                     "Pistolet:\n                                                    Sportowa",
