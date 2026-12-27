@@ -327,6 +327,11 @@ def parse_date_range_for_ics(date_str: str) -> Optional[Tuple[str, str]]:
     return start.strftime("%Y%m%d"), (end + timedelta(days=1)).strftime("%Y%m%d")
 
 
+def clean_text(text: str) -> str:
+    """Collapses the newlines and runs of spaces the portal leaves in texts."""
+    return re.sub(r"\s+", " ", text).strip()
+
+
 def escape_ics(text: str) -> str:
     """Escapes a TEXT value (RFC 5545, 3.3.11)."""
     text = text.replace("\\", "\\\\").replace(";", "\\;").replace(",", "\\,")
@@ -376,7 +381,7 @@ def save_calendars(competitions_data: List[Dict[str, Any]]):
             "PRODID:-//WZSS//Mapa Zawodow//PL",
             "CALSCALE:GREGORIAN",
             "METHOD:PUBLISH",
-            f"X-WR-CALNAME:{escape_ics(club_name)} - Zawody",
+            f"X-WR-CALNAME:{escape_ics(clean_text(club_name))} - Zawody",
             "REFRESH-INTERVAL;VALUE=DURATION:P1D",  # Suggest daily refresh
         ]
 
@@ -411,9 +416,9 @@ def save_calendars(competitions_data: List[Dict[str, Any]]):
                     f"DTEND;VALUE=DATE:{end_date}",
                     f"DTSTAMP:{now_str}",
                     f"UID:{uid}",
-                    f"SUMMARY:{escape_ics(comp['name'])}",
+                    f"SUMMARY:{escape_ics(clean_text(comp['name']))}",
                     f"DESCRIPTION:{description}",
-                    f"LOCATION:{escape_ics(location)}",
+                    f"LOCATION:{escape_ics(clean_text(location))}",
                     "END:VEVENT",
                 ]
             )

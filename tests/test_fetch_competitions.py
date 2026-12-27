@@ -91,6 +91,18 @@ def test_text_is_escaped_and_folded(files, monkeypatch):
     )
 
 
+def test_whitespace_in_names_is_collapsed(files, monkeypatch):
+    name = "Puchar\n\n          Prezesa     LOK"
+    location = "Strzelnica  A,\n   ul. Testowa 1"
+    run_main(monkeypatch, page(row("10 sty 2026", name, location=location)))
+    ics = calendar(files)
+    assert "SUMMARY:Puchar Prezesa LOK\r\n" in ics
+    assert "LOCATION:Strzelnica A\\, ul. Testowa 1\r\n" in ics
+    assert "UID:20260110-puchar_prezesa_lok@wzss.map\r\n" in ics
+    data = json.loads((files / "competitions.json").read_text(encoding="utf-8"))
+    assert data[0]["competitions"][0]["name"] == name
+
+
 @pytest.mark.parametrize(
     "html", [None, "<html><body>Przerwa techniczna</body></html>", page()]
 )
