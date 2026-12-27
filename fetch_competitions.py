@@ -4,12 +4,28 @@ import json
 import re
 import csv
 import os
+import sys
+from datetime import date, datetime, timedelta, timezone
 from typing import Dict, List, Set, Tuple, Any, Optional
 
 URL = "https://portal.wzss.pl/competitions/current"
 LOCATIONS_CSV_FILE = "locations.csv"
 COMPETITIONS_JSON_FILE = "competitions.json"
-locations_competitions: Dict[Tuple[str, str], Dict[str, Any]] = {}
+REQUEST_TIMEOUT = 60
+MONTHS = {
+    "sty": 1,
+    "lut": 2,
+    "mar": 3,
+    "kwi": 4,
+    "maj": 5,
+    "cze": 6,
+    "lip": 7,
+    "sie": 8,
+    "wrz": 9,
+    "paź": 10,
+    "lis": 11,
+    "gru": 12,
+}
 
 
 def sanitize_location(text: str) -> str:
@@ -23,35 +39,31 @@ def load_locations_data() -> Dict[str, Dict[str, Any]]:
         return {}
 
     locations = {}
-    try:
-        with open(LOCATIONS_CSV_FILE, "r", encoding="utf-8") as f:
-            reader = csv.DictReader(f)
-            for row in reader:
-                lat = (
-                    float(row["latitude"])
-                    if row["latitude"] and row["latitude"] != "None"
-                    else None
-                )
-                lon = (
-                    float(row["longitude"])
-                    if row["longitude"] and row["longitude"] != "None"
-                    else None
-                )
-                website = row.get("website", "")
-                locations[row["location_text"]] = {
-                    "latitude": lat,
-                    "longitude": lon,
-                    "website": website,
-                }
-    except (FileNotFoundError, ValueError, KeyError) as e:
-        print(f"Error loading {LOCATIONS_CSV_FILE}: {e}")
+    for name, row in read_locations_rows().items():
+        coords = {}
+        for key in ("latitude", "longitude"):
+            value = row.get(key)
+            try:
+                coords[key] = float(value) if value and value != "None" else None
+            except ValueError:
+                print(f"Invalid {key} {value!r} for '{name}' in {LOCATIONS_CSV_FILE}")
+                coords[key] = None
+        locations[name] = {**coords, "website": row.get("website") or ""}
     return locations
+
+
+def read_locations_rows() -> Dict[str, Dict[str, str]]:
+    """Reads the CSV rows as they are, keyed by location text."""
+    if not os.path.exists(LOCATIONS_CSV_FILE):
+        return {}
+    with open(LOCATIONS_CSV_FILE, "r", encoding="utf-8") as f:
+        return {row["location_text"]: row for row in csv.DictReader(f)}
 
 
 def fetch_competitions_html() -> Optional[str]:
     """Fetches the competitions HTML from the URL."""
     try:
-        response = requests.get(URL)
+        response = requests.get(URL, timeout=REQUEST_TIMEOUT)
         response.raise_for_status()
         return response.text
     except requests.exceptions.RequestException as e:
@@ -65,6 +77,7 @@ def parse_competitions(
     """Parses the HTML to extract competition data."""
     soup = BeautifulSoup(html, "html.parser")
 
+    locations_competitions: Dict[Tuple[str, str], Dict[str, Any]] = {}
     all_locations: Set[str] = set()
     club_websites: Dict[str, str] = {}
 
@@ -185,12 +198,18 @@ def update_locations_csv(
     locations_data: Dict[str, Dict[str, Any]],
     locations_competitions: Dict[Tuple[str, str], Dict[str, Any]],
 ):
-    """Creates or updates the locations CSV file."""
+    """Creates or updates the locations CSV file.
+
+    Rows that are not in the current listing are kept, so hand-entered
+    coordinates survive a club dropping off the portal for a while.
+    """
+    existing = read_locations_rows()
+    names = sorted(all_locations | set(existing))
     with open(LOCATIONS_CSV_FILE, "w", encoding="utf-8") as f:
         writer = csv.writer(f)
         writer.writerow(["location_text", "latitude", "longitude", "website"])
-        for loc in sorted(list(all_locations)):
-            coords = locations_data.get(loc, {})
+        for loc in names:
+            row = existing.get(loc, {})
             website = ""
             for k, v in locations_competitions.items():
                 if sanitize_location(v["location"]) == loc:
@@ -198,13 +217,13 @@ def update_locations_csv(
                         website = v["website"]
                         break
             if not website:
-                website = coords.get("website", "")
+                website = locations_data.get(loc, {}).get("website", "")
 
             writer.writerow(
-                [loc, coords.get("latitude", ""), coords.get("longitude", ""), website]
+                [loc, row.get("latitude", ""), row.get("longitude", ""), website]
             )
     print(
-        f"{LOCATIONS_CSV_FILE} file updated with {len(all_locations)} locations. Please fill in the missing coordinates."
+        f"{LOCATIONS_CSV_FILE} file updated with {len(names)} locations. Please fill in the missing coordinates."
     )
 
 
@@ -218,14 +237,23 @@ def main():
 
     locations_data = load_locations_data()
     html = fetch_competitions_html()
-    if html:
-        global locations_competitions
-        locations_competitions, all_locations = parse_competitions(html, locations_data)
-        final_competitions = list(locations_competitions.values())
+    if not html:
+        sys.exit("No data from the portal, keeping the previous files.")
 
-        save_competitions_json(final_competitions)
-        update_locations_csv(all_locations, locations_data, locations_competitions)
-        save_calendars(final_competitions)
+    locations_competitions, all_locations = parse_competitions(html, locations_data)
+    final_competitions = list(locations_competitions.values())
+
+    # A maintenance page or a changed layout must not replace good data.
+    if not any(
+        comp.get("name") and parse_date_range_for_ics(comp.get("date", ""))
+        for entry in final_competitions
+        for comp in entry["competitions"]
+    ):
+        sys.exit("No competitions found in the page, keeping the previous files.")
+
+    save_competitions_json(final_competitions)
+    update_locations_csv(all_locations, locations_data, locations_competitions)
+    save_calendars(final_competitions)
 
 
 def generate_slug(text: str) -> str:
@@ -261,70 +289,63 @@ def generate_slug(text: str) -> str:
 
 
 def parse_date_range_for_ics(date_str: str) -> Optional[Tuple[str, str]]:
-    """Parses date string like '10 sty 2026' or '27 - 28 lut 2026' into YYYYMMDD strings."""
-    months = {
-        "sty": 1,
-        "lut": 2,
-        "mar": 3,
-        "kwi": 4,
-        "maj": 5,
-        "cze": 6,
-        "lip": 7,
-        "sie": 8,
-        "wrz": 9,
-        "paź": 10,
-        "lis": 11,
-        "gru": 12,
-    }
+    """Parses a date or a date range into (DTSTART, exclusive DTEND) as YYYYMMDD.
 
-    try:
-        # Find year
-        year_match = re.search(r"(\d{4})", date_str)
-        year = int(year_match.group(1)) if year_match else 2026  # Fallback
+    Handles '10 sty 2026', '27 - 28 lut 2026', '27 lut - 1 mar 2026' and
+    ranges crossing a year ('31 gru - 2 sty 2027').
+    """
+    match = re.match(
+        r"\s*(\d{1,2})(?:\s*([^\W\d_]+))?(?:\s+(\d{4}))?"
+        r"(?:\s*[-–]\s*(\d{1,2})(?:\s*([^\W\d_]+))?(?:\s+(\d{4}))?)?",
+        date_str,
+    )
+    if not match:
+        return None
+    day1, month1, year1, day2, month2, year2 = match.groups()
 
-        # Find month
-        month = 0
-        for m_str, m_int in months.items():
-            if m_str in date_str.lower():
-                month = m_int
-                break
-        if month == 0:
-            return None
-
-        # Find day(s)
-        # Check for range "27 - 28"
-        range_match = re.search(r"(\d+)\s*-\s*(\d+)", date_str)
-        if range_match:
-            start_day = int(range_match.group(1))
-            end_day = int(range_match.group(2))
-
-            start_date = f"{year:04d}{month:02d}{start_day:02d}"
-            # ICS end date is exclusive, so we need end_day + 1
-            # Simple handling: assume same month. If end_day wraps month, logic is complex without datetime lib
-            # Using datetime to be safe
-            from datetime import date, timedelta
-
-            d_start = date(year, month, start_day)
-            d_end = date(year, month, end_day) + timedelta(days=1)
-            end_date = d_end.strftime("%Y%m%d")
-
-            return start_date, end_date
-        else:
-            # Single day
-            day_match = re.search(r"^(\d+)", date_str)
-            if day_match:
-                day = int(day_match.group(1))
-                from datetime import date, timedelta
-
-                d_start = date(year, month, day)
-                d_end = d_start + timedelta(days=1)
-                return d_start.strftime("%Y%m%d"), d_end.strftime("%Y%m%d")
-
-    except Exception as e:
-        print(f"Error parsing date '{date_str}': {e}")
+    start_month = MONTHS.get((month1 or month2 or "")[:3].lower())
+    end_month = MONTHS.get((month2 or month1 or "")[:3].lower())
+    if not start_month or not end_month:
         return None
 
-    return None
+    end_year = int(year2 or year1 or date.today().year)
+    if year1:
+        start_year = int(year1)
+    else:
+        # Only the end year is given: "31 gru - 2 sty 2027" starts in 2026.
+        start_year = end_year - 1 if start_month > end_month else end_year
+
+    try:
+        start = date(start_year, start_month, int(day1))
+        end = date(end_year, end_month, int(day2 or day1))
+    except ValueError as e:
+        print(f"Error parsing date '{date_str}': {e}")
+        return None
+    if end < start:
+        return None
+
+    return start.strftime("%Y%m%d"), (end + timedelta(days=1)).strftime("%Y%m%d")
+
+
+def escape_ics(text: str) -> str:
+    """Escapes a TEXT value (RFC 5545, 3.3.11)."""
+    text = text.replace("\\", "\\\\").replace(";", "\\;").replace(",", "\\,")
+    return re.sub(r"\r\n|\r|\n", "\\\\n", text)
+
+
+def fold_ics_line(line: str) -> str:
+    """Folds a content line to at most 75 octets without splitting characters."""
+    parts = []
+    current, size = "", 0
+    for char in line:
+        width = len(char.encode("utf-8"))
+        if size + width > 75:
+            parts.append(current)
+            current, size = " ", 1
+        current += char
+        size += width
+    parts.append(current)
+    return "\r\n".join(parts)
 
 
 def save_calendars(competitions_data: List[Dict[str, Any]]):
@@ -337,15 +358,15 @@ def save_calendars(competitions_data: List[Dict[str, Any]]):
     for entry in competitions_data:
         club_name = entry["club"]
         if club_name not in clubs_data:
-            clubs_data[club_name] = {"competitions": [], "location": entry["location"]}
-        # Merge competitions
-        clubs_data[club_name]["competitions"].extend(entry["competitions"])
+            clubs_data[club_name] = []
+        # One club can hold competitions at several ranges, keep the location
+        clubs_data[club_name].extend(
+            (entry["location"], comp) for comp in entry["competitions"]
+        )
 
-    from datetime import datetime
+    now_str = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%SZ")
 
-    now_str = datetime.utcnow().strftime("%Y%m%dT%H%M%SZ")
-
-    for club_name, data in clubs_data.items():
+    for club_name, events in clubs_data.items():
         slug = generate_slug(club_name)
         filepath = os.path.join(calendars_dir, f"{slug}.ics")
 
@@ -355,11 +376,11 @@ def save_calendars(competitions_data: List[Dict[str, Any]]):
             "PRODID:-//WZSS//Mapa Zawodow//PL",
             "CALSCALE:GREGORIAN",
             "METHOD:PUBLISH",
-            f"X-WR-CALNAME:{club_name} - Zawody",
+            f"X-WR-CALNAME:{escape_ics(club_name)} - Zawody",
             "REFRESH-INTERVAL;VALUE=DURATION:P1D",  # Suggest daily refresh
         ]
 
-        for comp in data["competitions"]:
+        for location, comp in events:
             if not comp.get("date") or not comp.get("name"):
                 continue
 
@@ -375,9 +396,11 @@ def save_calendars(competitions_data: List[Dict[str, Any]]):
             )
             weapons_desc = re.sub(r"\s+", " ", weapons_desc)
 
-            description = f"Bronie: {weapons_desc}"
+            description = escape_ics(f"Bronie: {weapons_desc}")
             if comp.get("regulation_link"):
-                description += f"\\nRegulamin: {comp['regulation_link']}"
+                description += "\\n" + escape_ics(
+                    f"Regulamin: {comp['regulation_link']}"
+                )
 
             uid = f"{start_date}-{generate_slug(comp['name'])}@wzss.map"
 
@@ -388,9 +411,9 @@ def save_calendars(competitions_data: List[Dict[str, Any]]):
                     f"DTEND;VALUE=DATE:{end_date}",
                     f"DTSTAMP:{now_str}",
                     f"UID:{uid}",
-                    f"SUMMARY:{comp['name']}",
+                    f"SUMMARY:{escape_ics(comp['name'])}",
                     f"DESCRIPTION:{description}",
-                    f"LOCATION:{data['location']}",
+                    f"LOCATION:{escape_ics(location)}",
                     "END:VEVENT",
                 ]
             )
@@ -398,7 +421,7 @@ def save_calendars(competitions_data: List[Dict[str, Any]]):
         ics_content.append("END:VCALENDAR")
 
         with open(filepath, "w", encoding="utf-8") as f:
-            f.write("\r\n".join(ics_content))
+            f.write("".join(fold_ics_line(x) + "\r\n" for x in ics_content))
 
     print(f"Generated {len(clubs_data)} ICS calendars in {calendars_dir}")
 
