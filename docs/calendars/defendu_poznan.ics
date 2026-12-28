@@ -8,98 +8,54 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20260307
 DTEND;VALUE=DATE:20260308
-DTSTAMP:20261228T103546Z
+DTSTAMP:20261228T112109Z
 UID:20260307-mgun@wzss.map
 SUMMARY:MGUN
-DESCRIPTION:Bronie: Karabin: Sportowa, Pistolet: Sportowa i Dynamiczna, Strzelba: Sportowa i Dynamiczna, Klasa: Open\nRegulamin: https://portal.wzss.pl/regulation/1148
-LOCATION:Hive, Młyńska, Józefowo
+DESCRIPTION:Bronie: Karabin: Sportowa\, Pistolet: Sportowa i Dynamiczna\, S
+ trzelba: Sportowa i Dynamiczna\, Klasa: Open\nRegulamin: https://portal.wz
+ ss.pl/regulation/1148
+LOCATION:Hive\, Młyńska\, Józefowo
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20260718
 DTEND;VALUE=DATE:20260719
-DTSTAMP:20261228T103546Z
+DTSTAMP:20261228T112109Z
 UID:20260718-trophy_mgun_zawody_odbywaja_sie_w_cyklu_mgun_2026@wzss.map
-SUMMARY:trophy
-    
-
-
-
-
-                                                            MGUN
-                                                        
-
-                                                                (zawody odbywają się w cyklu:
-                                                                                                                                    
-                                                                        MGUN 2026
-                                                                    
-                                                                )
-DESCRIPTION:Bronie: Karabin: Sportowa, Pistolet: Sportowa, Strzelba: Sportowa, Klasa: Open\nRegulamin: https://portal.wzss.pl/regulation/1201
-LOCATION:Hive, Młyńska, Józefowo
+SUMMARY:trophy MGUN (zawody odbywają się w cyklu: MGUN 2026 )
+DESCRIPTION:Bronie: Karabin: Sportowa\, Pistolet: Sportowa\, Strzelba: Spor
+ towa\, Klasa: Open\nRegulamin: https://portal.wzss.pl/regulation/1201
+LOCATION:Hive\, Młyńska\, Józefowo
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20260822
 DTEND;VALUE=DATE:20260823
-DTSTAMP:20261228T103546Z
+DTSTAMP:20261228T112109Z
 UID:20260822-trophy_mgun_zawody_odbywaja_sie_w_cyklu_mgun_2026@wzss.map
-SUMMARY:trophy
-    
-
-
-
-
-                                                            MGUN
-                                                        
-
-                                                                (zawody odbywają się w cyklu:
-                                                                                                                                    
-                                                                        MGUN 2026
-                                                                    
-                                                                )
-DESCRIPTION:Bronie: Karabin: Sportowa, Pistolet: Sportowa, Strzelba: Sportowa, Klasa: Open\nRegulamin: https://portal.wzss.pl/regulation/1189
-LOCATION:Hive, Młyńska, Józefowo
+SUMMARY:trophy MGUN (zawody odbywają się w cyklu: MGUN 2026 )
+DESCRIPTION:Bronie: Karabin: Sportowa\, Pistolet: Sportowa\, Strzelba: Spor
+ towa\, Klasa: Open\nRegulamin: https://portal.wzss.pl/regulation/1189
+LOCATION:Hive\, Młyńska\, Józefowo
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261108
-DTSTAMP:20261228T103546Z
+DTSTAMP:20261228T112109Z
 UID:20261107-trophy_mgun_zawody_odbywaja_sie_w_cyklu_mgun_2026@wzss.map
-SUMMARY:trophy
-    
-
-
-
-
-                                                            MGUN
-                                                        
-
-                                                                (zawody odbywają się w cyklu:
-                                                                                                                                    
-                                                                        MGUN 2026
-                                                                    
-                                                                )
-DESCRIPTION:Bronie: Karabin: Sportowa, Pistolet: Sportowa, Strzelba: Sportowa, Klasa: Open\nRegulamin: https://portal.wzss.pl/regulation/1202
-LOCATION:Hive, Młyńska, Józefowo
+SUMMARY:trophy MGUN (zawody odbywają się w cyklu: MGUN 2026 )
+DESCRIPTION:Bronie: Karabin: Sportowa\, Pistolet: Sportowa\, Strzelba: Spor
+ towa\, Klasa: Open\nRegulamin: https://portal.wzss.pl/regulation/1202
+LOCATION:Hive\, Młyńska\, Józefowo
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261128
 DTEND;VALUE=DATE:20261129
-DTSTAMP:20261228T103546Z
-UID:20261128-trophy_memorial_mariusza_koziarskiego_zawody_odbywaja_sie_w_cyklu_idpa@wzss.map
-SUMMARY:trophy
-    
-
-
-
-
-                                                            Memoriał Mariusza Koziarskiego
-                                                        
-
-                                                                (zawody odbywają się w cyklu:
-                                                                                                                                    
-                                                                        IDPA
-                                                                    
-                                                                )
-DESCRIPTION:Bronie: Karabin: Dynamiczna, Pistolet: Dynamiczna, Klasa: Open\nRegulamin: https://portal.wzss.pl/regulation/1204
-LOCATION:Hive, Młyńska, Józefowo
+DTSTAMP:20261228T112109Z
+UID:20261128-trophy_memorial_mariusza_koziarskiego_zawody_odbywaja_sie_w_cy
+ klu_idpa@wzss.map
+SUMMARY:trophy Memoriał Mariusza Koziarskiego (zawody odbywają się w cyk
+ lu: IDPA )
+DESCRIPTION:Bronie: Karabin: Dynamiczna\, Pistolet: Dynamiczna\, Klasa: Ope
+ n\nRegulamin: https://portal.wzss.pl/regulation/1204
+LOCATION:Hive\, Młyńska\, Józefowo
 END:VEVENT
 END:VCALENDAR

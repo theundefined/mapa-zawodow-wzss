@@ -8,55 +8,61 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20260426
 DTEND;VALUE=DATE:20260427
-DTSTAMP:20261228T103546Z
+DTSTAMP:20261228T112109Z
 UID:20260426-wiosna_2026@wzss.map
 SUMMARY:Wiosna 2026
-DESCRIPTION:Bronie: Karabin: Sportowa, Pistolet: Sportowa, Strzelba: Sportowa, Klasa: Open\nRegulamin: https://portal.wzss.pl/regulation/1448
+DESCRIPTION:Bronie: Karabin: Sportowa\, Pistolet: Sportowa\, Strzelba: Spor
+ towa\, Klasa: Open\nRegulamin: https://portal.wzss.pl/regulation/1448
 LOCATION:Kazimierz Biskupi
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20260524
 DTEND;VALUE=DATE:20260525
-DTSTAMP:20261228T103546Z
+DTSTAMP:20261228T112109Z
 UID:20260524-wiosna_ii_2026@wzss.map
 SUMMARY:Wiosna II 2026
-DESCRIPTION:Bronie: Karabin: Sportowa, Pistolet: Sportowa, Strzelba: Sportowa, Klasa: Open\nRegulamin: https://portal.wzss.pl/regulation/1467
+DESCRIPTION:Bronie: Karabin: Sportowa\, Pistolet: Sportowa\, Strzelba: Spor
+ towa\, Klasa: Open\nRegulamin: https://portal.wzss.pl/regulation/1467
 LOCATION:Kazimierz Biskupi
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20260927
 DTEND;VALUE=DATE:20260928
-DTSTAMP:20261228T103546Z
+DTSTAMP:20261228T112109Z
 UID:20260927-jesien_2026@wzss.map
 SUMMARY:Jesień 2026
-DESCRIPTION:Bronie: Karabin: Sportowa, Pistolet: Sportowa, Strzelba: Sportowa, Klasa: Open\nRegulamin: https://portal.wzss.pl/regulation/1550
+DESCRIPTION:Bronie: Karabin: Sportowa\, Pistolet: Sportowa\, Strzelba: Spor
+ towa\, Klasa: Open\nRegulamin: https://portal.wzss.pl/regulation/1550
 LOCATION:Kazimierz Biskupi
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20260621
 DTEND;VALUE=DATE:20260622
-DTSTAMP:20261228T103546Z
+DTSTAMP:20261228T112109Z
 UID:20260621-lato_2026@wzss.map
 SUMMARY:LATO 2026
-DESCRIPTION:Bronie: Karabin: Sportowa, Pistolet: Sportowa, Strzelba: Sportowa, Klasa: Open\nRegulamin: https://portal.wzss.pl/regulation/1483
-LOCATION:Kazimierz Biskupi
+DESCRIPTION:Bronie: Karabin: Sportowa\, Pistolet: Sportowa\, Strzelba: Spor
+ towa\, Klasa: Open\nRegulamin: https://portal.wzss.pl/regulation/1483
+LOCATION:Kazimierz Biskupi ul. Kościuszki 6
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
-DTSTAMP:20261228T103546Z
+DTSTAMP:20261228T112109Z
 UID:20261122-jesien_ii@wzss.map
 SUMMARY:Jesień II
-DESCRIPTION:Bronie: Karabin: Sportowa, Pistolet: Sportowa, Strzelba: Sportowa, Klasa: Open\nRegulamin: https://portal.wzss.pl/regulation/1558
-LOCATION:Kazimierz Biskupi
+DESCRIPTION:Bronie: Karabin: Sportowa\, Pistolet: Sportowa\, Strzelba: Spor
+ towa\, Klasa: Open\nRegulamin: https://portal.wzss.pl/regulation/1558
+LOCATION:Kazimierz Biskupi\, Kościuszki 6\, 62-530 Kazimierz Biskupi
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261227
 DTEND;VALUE=DATE:20261228
-DTSTAMP:20261228T103546Z
+DTSTAMP:20261228T112109Z
 UID:20261227-ostatnia_szansa@wzss.map
 SUMMARY:OSTATNIA SZANSA
-DESCRIPTION:Bronie: Karabin: Sportowa, Pistolet: Sportowa, Strzelba: Sportowa, Klasa: Open\nRegulamin: https://portal.wzss.pl/regulation/1625
-LOCATION:Kazimierz Biskupi
+DESCRIPTION:Bronie: Karabin: Sportowa\, Pistolet: Sportowa\, Strzelba: Spor
+ towa\, Klasa: Open\nRegulamin: https://portal.wzss.pl/regulation/1625
+LOCATION:Kazimierz Biskupi\, Kościuszki 6\, 62-530 Kazimierz Biskupi
 END:VEVENT
 END:VCALENDAR

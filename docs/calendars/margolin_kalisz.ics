@@ -8,19 +8,24 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20260627
 DTEND;VALUE=DATE:20260628
-DTSTAMP:20261228T103546Z
-UID:20260627-o_puchar_prezesa_klubu_strrzeleckiego_margolin_grunwald_616@wzss.map
+DTSTAMP:20261228T112109Z
+UID:20260627-o_puchar_prezesa_klubu_strrzeleckiego_margolin_grunwald_616@wz
+ ss.map
 SUMMARY:O Puchar Prezesa Klubu Strrzeleckiego Margolin-Grunwald "616"
-DESCRIPTION:Bronie: Karabin: Sportowa, Pistolet: Sportowa, Strzelba: Sportowa, Klasa: Open\nRegulamin: https://portal.wzss.pl/regulation/1403
+DESCRIPTION:Bronie: Karabin: Sportowa\, Pistolet: Sportowa\, Strzelba: Spor
+ towa\, Klasa: Open\nRegulamin: https://portal.wzss.pl/regulation/1403
 LOCATION:Strzelnica sportowa Jóźwiak Nowolipsk 59 k/Chocza
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20260808
 DTEND;VALUE=DATE:20260812
-DTSTAMP:20261228T103546Z
-UID:20260808-zakonczenie_lata_klub_strzelecki_margolin_swieto_wojska_polskiego@wzss.map
-SUMMARY:Zakończenie Lata- Klub Strzelecki Margolin-Święto Wojska Polskiego
-DESCRIPTION:Bronie: Karabin: Sportowa, Pistolet: Sportowa, Strzelba: Sportowa, Klasa: Open\nRegulamin: https://portal.wzss.pl/regulation/1404
-LOCATION:Strzelnica sportowa Jóźwiak Nowolipsk 59 k/Chocza
+DTSTAMP:20261228T112109Z
+UID:20260808-zakonczenie_lata_klub_strzelecki_margolin_swieto_wojska_polski
+ ego@wzss.map
+SUMMARY:Zakończenie Lata- Klub Strzelecki Margolin-Święto Wojska Polskie
+ go
+DESCRIPTION:Bronie: Karabin: Sportowa\, Pistolet: Sportowa\, Strzelba: Spor
+ towa\, Klasa: Open\nRegulamin: https://portal.wzss.pl/regulation/1404
+LOCATION:Strzelnica Sportowa "Jóźwiak" Nowolipsk 59 k/Chocza
 END:VEVENT
 END:VCALENDAR

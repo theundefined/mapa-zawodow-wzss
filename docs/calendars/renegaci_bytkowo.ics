@@ -8,28 +8,31 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20260411
 DTEND;VALUE=DATE:20260413
-DTSTAMP:20261228T103546Z
+DTSTAMP:20261228T112109Z
 UID:20260411-pcsl_nieczajna_vol1@wzss.map
 SUMMARY:PCSL Nieczajna vol1
-DESCRIPTION:Bronie: Karabin: Dynamiczna, Pistolet: Dynamiczna, Klasa:\nRegulamin: https://portal.wzss.pl/regulation/1434
+DESCRIPTION:Bronie: Karabin: Dynamiczna\, Pistolet: Dynamiczna\, Klasa:\nRe
+ gulamin: https://portal.wzss.pl/regulation/1434
 LOCATION:Nieczajna 33
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261107
 DTEND;VALUE=DATE:20261109
-DTSTAMP:20261228T103546Z
+DTSTAMP:20261228T112109Z
 UID:20261107-pcsl_nieczajna_vol_2@wzss.map
 SUMMARY:PCSL Nieczajna Vol 2
-DESCRIPTION:Bronie: Karabin: Dynamiczna, Pistolet: Dynamiczna, Klasa: Open Młodzicy Juniorzy\nRegulamin: https://portal.wzss.pl/regulation/1560
+DESCRIPTION:Bronie: Karabin: Dynamiczna\, Pistolet: Dynamiczna\, Klasa: Ope
+ n Młodzicy Juniorzy\nRegulamin: https://portal.wzss.pl/regulation/1560
 LOCATION:Nieczajna 33
 END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261121
 DTEND;VALUE=DATE:20261122
-DTSTAMP:20261228T103546Z
+DTSTAMP:20261228T112109Z
 UID:20261121-wkkw_2026@wzss.map
 SUMMARY:WKKW 2026
-DESCRIPTION:Bronie: Karabin: Dynamiczna, Klasa: Open Młodzicy Juniorzy\nRegulamin: https://portal.wzss.pl/regulation/1604
-LOCATION:Nieczajna 33
+DESCRIPTION:Bronie: Karabin: Dynamiczna\, Klasa: Open Młodzicy Juniorzy\nR
+ egulamin: https://portal.wzss.pl/regulation/1604
+LOCATION:Nieczajna33
 END:VEVENT
 END:VCALENDAR
