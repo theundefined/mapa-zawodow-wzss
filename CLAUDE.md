@@ -6,7 +6,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 Nieoficjalna, statyczna mapa zawodów strzeleckich Wielkopolskiego Związku Strzelectwa Sportowego (WZSS). Codziennie w nocy dane są scrapowane z `https://portal.wzss.pl/competitions/current`, przetwarzane do JSON-a i plików `.ics`, a strona (Leaflet + vanilla JS) publikowana jest na GitHub Pages z katalogu `docs/`.
 
-Nie ma tu buildu, frameworka JS ani testów — to celowo prosty, kilkuplikowy projekt automatyzowany przez GitHub Actions.
+Nie ma tu buildu ani frameworka JS — to celowo prosty, kilkuplikowy projekt automatyzowany przez GitHub Actions.
 
 ## Komendy
 
@@ -26,11 +26,15 @@ python verify_locations.py
 python -m http.server 8000
 # -> http://localhost:8000/map.html
 
-# Lint (konfiguracja ruff istnieje w .ruff_cache, ale brak pliku konfiguracyjnego ruff w repo)
+# Lint i testy (to samo robi .github/workflows/ci.yml na PR i push do main)
 ruff check .
+python -m pytest
+TZ=Europe/Warsaw node --test tests/page.test.mjs
 ```
 
-Brak testów jednostkowych w repo.
+Testy Pythona używają syntetycznego HTML-a (bez sieci). `tests/page.test.mjs` testuje czyste funkcje
+z bloku `// <helpers>` w `map.html`, pilnuje zgodności z `docs/index.html` i sprawdza `docs/sw.js`.
+Gdy scraper nie znajdzie żadnych zawodów albo portal nie odpowiada, kończy się błędem i nie nadpisuje danych.
 
 ## Architektura
 
@@ -59,6 +63,6 @@ Cron codziennie o 3:00 UTC + `workflow_dispatch`. Kroki: `fetch_competitions.py`
 
 ## Uwagi przy edycji
 
-- `locations.csv` jest częściowo ręcznie kuratorowany (współrzędne) — nie nadpisuj go bezmyślnie, scraper dopisuje tylko nowe lokalizacje, nie usuwa istniejących wpisów.
+- `locations.csv` jest częściowo ręcznie kuratorowany (współrzędne) — nie nadpisuj go bezmyślnie, scraper dopisuje tylko nowe lokalizacje, nie usuwa istniejących wpisów (także tych, których akurat nie ma na portalu).
 - Zmiany w logice parsowania HTML w `fetch_competitions.py` warto weryfikować względem aktualnej struktury `https://portal.wzss.pl/competitions/current`, bo selektory bazują na konkretnych klasach Tailwind, które mogą się zmienić bez ostrzeżenia.
 - `competitions.json` i pliki `.ics` w katalogu głównym oraz w `docs/` to wygenerowane artefakty — zwykle nie edytuje się ich ręcznie, tylko przez ponowne uruchomienie `fetch_competitions.py`.
