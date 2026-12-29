@@ -8,7 +8,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20260222
 DTEND;VALUE=DATE:20260223
-DTSTAMP:20261228T112109Z
+DTSTAMP:20261229T101345Z
 UID:20260222-otwarte_zawody_historyczne_bitwa_o_cytadele@wzss.map
 SUMMARY:Otwarte Zawody Historyczne "Bitwa o Cytadelę"
 DESCRIPTION:Bronie: Karabin: Sportowa\, Pistolet: Sportowa\, Strzelba: Spor
@@ -18,7 +18,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20260322
 DTEND;VALUE=DATE:20260323
-DTSTAMP:20261228T112109Z
+DTSTAMP:20261229T101345Z
 UID:20260322-otwarte_zawody_sportowe_wiosna@wzss.map
 SUMMARY:Otwarte Zawody Sportowe "Wiosna"
 DESCRIPTION:Bronie: Karabin: Sportowa\, Pistolet: Sportowa\, Strzelba: Spor
@@ -28,7 +28,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20260524
 DTEND;VALUE=DATE:20260525
-DTSTAMP:20261228T112109Z
+DTSTAMP:20261229T101345Z
 UID:20260524-otwarte_zawody_historyczne_bitwa_o_monte_cassino@wzss.map
 SUMMARY:Otwarte Zawody Historyczne "Bitwa o Monte Cassino"
 DESCRIPTION:Bronie: Karabin: Sportowa\, Pistolet: Sportowa\, Strzelba: Spor
@@ -38,7 +38,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20260621
 DTEND;VALUE=DATE:20260622
-DTSTAMP:20261228T112109Z
+DTSTAMP:20261229T101345Z
 UID:20260621-otwarte_zawody_sportowe_lato@wzss.map
 SUMMARY:Otwarte Zawody Sportowe "Lato"
 DESCRIPTION:Bronie: Karabin: Sportowa\, Pistolet: Sportowa\, Strzelba: Spor
@@ -48,7 +48,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20260809
 DTEND;VALUE=DATE:20260810
-DTSTAMP:20261228T112109Z
+DTSTAMP:20261229T101345Z
 UID:20260809-otwarte_zawody_historyczne_swieto_wojska_polskiego@wzss.map
 SUMMARY:Otwarte Zawody Historyczne "Święto Wojska Polskiego"
 DESCRIPTION:Bronie: Karabin: Sportowa\, Pistolet: Sportowa\, Strzelba: Spor
@@ -58,7 +58,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261004
 DTEND;VALUE=DATE:20261005
-DTSTAMP:20261228T112109Z
+DTSTAMP:20261229T101345Z
 UID:20261004-otwarte_zawody_sportowe_jesien@wzss.map
 SUMMARY:Otwarte Zawody Sportowe "Jesień"
 DESCRIPTION:Bronie: Karabin: Sportowa\, Pistolet: Sportowa\, Strzelba: Spor
@@ -68,7 +68,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261115
 DTEND;VALUE=DATE:20261116
-DTSTAMP:20261228T112109Z
+DTSTAMP:20261229T101345Z
 UID:20261115-otwarte_zawody_historyczne_swieto_niepodleglosci@wzss.map
 SUMMARY:Otwarte Zawody Historyczne "Święto Niepodległości"
 DESCRIPTION:Bronie: Karabin: Sportowa\, Pistolet: Sportowa\, Strzelba: Spor
@@ -76,13 +76,93 @@ DESCRIPTION:Bronie: Karabin: Sportowa\, Pistolet: Sportowa\, Strzelba: Spor
 LOCATION:Strzelnica Lizawka Poznań
 END:VEVENT
 BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270321
+DTEND;VALUE=DATE:20270322
+DTSTAMP:20261229T101345Z
+UID:20270321-otwarte_zawody_sportowe_wiosna@wzss.map
+SUMMARY:Otwarte Zawody Sportowe "Wiosna"
+DESCRIPTION:Bronie: Karabin: Sportowa\, Pistolet: Sportowa\, Strzelba: Spor
+ towa\, Klasa: Open\nRegulamin: https://portal.wzss.pl/regulation/1695
+LOCATION:Strzelnica Lizawka Poznań
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270620
+DTEND;VALUE=DATE:20270621
+DTSTAMP:20261229T101345Z
+UID:20270620-otwarte_zawody_sportowe_lato@wzss.map
+SUMMARY:Otwarte Zawody Sportowe "Lato"
+DESCRIPTION:Bronie: Karabin: Sportowa\, Pistolet: Sportowa\, Strzelba: Spor
+ towa\, Klasa: Open\nRegulamin: https://portal.wzss.pl/regulation/1697
+LOCATION:Strzelnica Lizawka Poznań
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20271003
+DTEND;VALUE=DATE:20271004
+DTSTAMP:20261229T101345Z
+UID:20271003-otwarte_zawody_sportowe_jesien@wzss.map
+SUMMARY:Otwarte Zawody Sportowe "Jesień"
+DESCRIPTION:Bronie: Karabin: Sportowa\, Pistolet: Sportowa\, Strzelba: Spor
+ towa\, Klasa: Open
+LOCATION:Strzelnica Lizawka Poznań
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20271205
+DTEND;VALUE=DATE:20271206
+DTSTAMP:20261229T101345Z
+UID:20271205-otwarte_zawody_sportowe_zima@wzss.map
+SUMMARY:Otwarte Zawody Sportowe "Zima"
+DESCRIPTION:Bronie: Karabin: Sportowa\, Pistolet: Sportowa\, Strzelba: Spor
+ towa\, Klasa: Open\nRegulamin: https://portal.wzss.pl/regulation/1701
+LOCATION:Strzelnica Lizawka Poznań
+END:VEVENT
+BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
-DTSTAMP:20261228T112109Z
+DTSTAMP:20261229T101345Z
 UID:20261206-otwarte_zawody_sportowe_zima@wzss.map
 SUMMARY:Otwarte Zawody Sportowe "Zima"
 DESCRIPTION:Bronie: Karabin: Sportowa\, Pistolet: Sportowa\, Strzelba: Spor
  towa\, Klasa: Open\nRegulamin: https://portal.wzss.pl/regulation/1408
 LOCATION:Strzelnica Lizawka Poznań
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270221
+DTEND;VALUE=DATE:20270222
+DTSTAMP:20261229T101345Z
+UID:20270221-otwarte_zawody_historyczne_bitwa_o_cytadele@wzss.map
+SUMMARY:Otwarte Zawody Historyczne "Bitwa o Cytadelę"
+DESCRIPTION:Bronie: Karabin: Sportowa\, Pistolet: Sportowa\, Strzelba: Spor
+ towa\, Klasa: Open\nRegulamin: https://portal.wzss.pl/regulation/1694
+LOCATION:Strzelnica Lizawka
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270523
+DTEND;VALUE=DATE:20270524
+DTSTAMP:20261229T101345Z
+UID:20270523-otwarte_zawody_historyczne_bitwa_o_monte_cassino@wzss.map
+SUMMARY:Otwarte Zawody Historyczne "Bitwa o Monte Cassino" "
+DESCRIPTION:Bronie: Karabin: Sportowa\, Pistolet: Sportowa\, Strzelba: Spor
+ towa\, Klasa: Open
+LOCATION:Strzelnica Lizawka
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20270816
+DTSTAMP:20261229T101345Z
+UID:20270815-otwarte_zawody_historyczne_swieto_wojska_polskiego@wzss.map
+SUMMARY:Otwarte Zawody Historyczne "Święto Wojska Polskiego"
+DESCRIPTION:Bronie: Karabin: Sportowa\, Pistolet: Sportowa\, Strzelba: Spor
+ towa\, Klasa: Open\nRegulamin: https://portal.wzss.pl/regulation/1698
+LOCATION:Strzelnica Lizawka
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20271107
+DTEND;VALUE=DATE:20271108
+DTSTAMP:20261229T101345Z
+UID:20271107-otwarte_zawody_historyczne_swieto_niepodleglosci@wzss.map
+SUMMARY:Otwarte Zawody Historyczne "Święto Niepodległości"
+DESCRIPTION:Bronie: Karabin: Sportowa\, Pistolet: Sportowa\, Strzelba: Spor
+ towa\, Klasa: Open\nRegulamin: https://portal.wzss.pl/regulation/1700
+LOCATION:Strzelnica Lizawka
 END:VEVENT
 END:VCALENDAR

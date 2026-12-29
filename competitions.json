@@ -419,8 +419,20 @@
                 ]
             },
             {
+                "date": "9 sty 2027",
+                "name": "Otwarte Zawody Strzeleckie \"ZIMA\"",
+                "regulation_link": "https://portal.wzss.pl/regulation/1635",
+                "weapons": [
+                    "Karabin:\n                                                    Sportowa",
+                    "Pistolet:\n                                                    Sportowa",
+                    "Strzelba:\n                                                    Sportowa",
+                    "Klasa:\n                                                                                                    Open"
+                ]
+            },
+            {
                 "date": "13 lut 2027",
                 "name": "Otwarte Zawody Strzeleckie \"Walentynkowe Celowanie\"",
+                "regulation_link": "https://portal.wzss.pl/regulation/1636",
                 "weapons": [
                     "Karabin:\n                                                    Sportowa",
                     "Pistolet:\n                                                    Sportowa",
@@ -441,6 +453,7 @@
             {
                 "date": "10 kwi 2027",
                 "name": "Otwarte Zawody Strzeleckie \"Kwiecisty Świst\"",
+                "regulation_link": "https://portal.wzss.pl/regulation/1638",
                 "weapons": [
                     "Karabin:\n                                                    Sportowa",
                     "Pistolet:\n                                                    Sportowa",
@@ -451,6 +464,7 @@
             {
                 "date": "15 maj 2027",
                 "name": "Otwarte Zawody Strzeleckie \"Majówkowe Strzały\"",
+                "regulation_link": "https://portal.wzss.pl/regulation/1639",
                 "weapons": [
                     "Karabin:\n                                                    Sportowa",
                     "Pistolet:\n                                                    Sportowa",
@@ -461,6 +475,7 @@
             {
                 "date": "26 cze 2027",
                 "name": "Otwarte Zawody Strzeleckie \"Wakacje\"",
+                "regulation_link": "https://portal.wzss.pl/regulation/1640",
                 "weapons": [
                     "Karabin:\n                                                    Sportowa",
                     "Pistolet:\n                                                    Sportowa",
@@ -471,6 +486,7 @@
             {
                 "date": "21 sie 2027",
                 "name": "Otwarte Zawody Strzeleckie \"Lato\"",
+                "regulation_link": "https://portal.wzss.pl/regulation/1641",
                 "weapons": [
                     "Karabin:\n                                                    Sportowa",
                     "Pistolet:\n                                                    Sportowa",
@@ -481,6 +497,7 @@
             {
                 "date": "5 wrz 2027",
                 "name": "Puchar Wielkopolski i Jarocina",
+                "regulation_link": "https://portal.wzss.pl/regulation/1642",
                 "weapons": [
                     "Karabin:\n                                                    Sportowa",
                     "Pistolet:\n                                                    Sportowa",
@@ -491,6 +508,7 @@
             {
                 "date": "18 wrz 2027",
                 "name": "Otwarte Zawody Strzeleckie \"Kampania Wrześniowa\"",
+                "regulation_link": "https://portal.wzss.pl/regulation/1643",
                 "weapons": [
                     "Karabin:\n                                                    Sportowa",
                     "Pistolet:\n                                                    Sportowa",
@@ -501,6 +519,7 @@
             {
                 "date": "9 paź 2027",
                 "name": "Otwarte Zawody Strzeleckie \"Jesień\"",
+                "regulation_link": "https://portal.wzss.pl/regulation/1644",
                 "weapons": [
                     "Karabin:\n                                                    Sportowa",
                     "Pistolet:\n                                                    Sportowa",
@@ -511,6 +530,7 @@
             {
                 "date": "6 lis 2027",
                 "name": "Otwarte Zawody Strzeleckie \" Andrzejkowe Strzelanie\"",
+                "regulation_link": "https://portal.wzss.pl/regulation/1645",
                 "weapons": [
                     "Karabin:\n                                                    Sportowa",
                     "Pistolet:\n                                                    Sportowa",
@@ -521,6 +541,7 @@
             {
                 "date": "4 gru 2027",
                 "name": "Otwarte Zawody Strzeleckie \" Mikołajkowe Tarcze\"",
+                "regulation_link": "https://portal.wzss.pl/regulation/1646",
                 "weapons": [
                     "Karabin:\n                                                    Sportowa",
                     "Pistolet:\n                                                    Sportowa",
@@ -1628,16 +1649,6 @@
                     "Strzelba:\n                                                    Sportowa",
                     "Klasa:\n                                                                                                    Open"
                 ]
-            },
-            {
-                "date": "28 lis 2026",
-                "name": "trophy\n    \n\n\n\n\n                                                            Memoriał Mariusza Koziarskiego\n                                                        \n\n                                                                (zawody odbywają się w cyklu:\n                                                                                                                                    \n                                                                        IDPA\n                                                                    \n                                                                )",
-                "regulation_link": "https://portal.wzss.pl/regulation/1204",
-                "weapons": [
-                    "Karabin:\n                                                    Dynamiczna",
-                    "Pistolet:\n                                                    Dynamiczna",
-                    "Klasa:\n                                                                                                    Open"
-                ]
             }
         ]
     },
@@ -2267,6 +2278,49 @@
                     "Strzelba:\n                                                    Sportowa",
                     "Klasa:\n                                                                                                    Open"
                 ]
+            },
+            {
+                "date": "21 mar 2027",
+                "name": "Otwarte Zawody Sportowe \"Wiosna\"",
+                "regulation_link": "https://portal.wzss.pl/regulation/1695",
+                "weapons": [
+                    "Karabin:\n                                                    Sportowa",
+                    "Pistolet:\n                                                    Sportowa",
+                    "Strzelba:\n                                                    Sportowa",
+                    "Klasa:\n                                                                                                    Open"
+                ]
+            },
+            {
+                "date": "20 cze 2027",
+                "name": "Otwarte Zawody Sportowe \"Lato\"",
+                "regulation_link": "https://portal.wzss.pl/regulation/1697",
+                "weapons": [
+                    "Karabin:\n                                                    Sportowa",
+                    "Pistolet:\n                                                    Sportowa",
+                    "Strzelba:\n                                                    Sportowa",
+                    "Klasa:\n                                                                                                    Open"
+                ]
+            },
+            {
+                "date": "3 paź 2027",
+                "name": "Otwarte Zawody Sportowe \"Jesień\"",
+                "weapons": [
+                    "Karabin:\n                                                    Sportowa",
+                    "Pistolet:\n                                                    Sportowa",
+                    "Strzelba:\n                                                    Sportowa",
+                    "Klasa:\n                                                                                                    Open"
+                ]
+            },
+            {
+                "date": "5 gru 2027",
+                "name": "Otwarte Zawody Sportowe \"Zima\"",
+                "regulation_link": "https://portal.wzss.pl/regulation/1701",
+                "weapons": [
+                    "Karabin:\n                                                    Sportowa",
+                    "Pistolet:\n                                                    Sportowa",
+                    "Strzelba:\n                                                    Sportowa",
+                    "Klasa:\n                                                                                                    Open"
+                ]
             }
         ]
     },
@@ -2579,6 +2633,7 @@
             {
                 "date": "12 - 14 lut 2027",
                 "name": "IV EDYCJA POZNAŃ FIVE STEEL O PUCHAR PREZESA WIELKOPOLSKIEGO ZWIĄZKU STRZELECTWA SPORTOWEGO",
+                "regulation_link": "https://portal.wzss.pl/regulation/1688",
                 "weapons": [
                     "Karabin:\n                                                    Dynamiczna",
                     "Pistolet:\n                                                    Dynamiczna",
@@ -6104,6 +6159,26 @@
         ]
     },
     {
+        "club": "NSS Czarnków",
+        "location": "Strzelnica KBS Margonin ul. Strzelecka 9, 64-830 Margonin",
+        "latitude": null,
+        "longitude": null,
+        "website": "https://portal.wzss.pl",
+        "competitions": [
+            {
+                "date": "9 sty 2027",
+                "name": "Zawody Styczniowe",
+                "regulation_link": "https://portal.wzss.pl/regulation/1686",
+                "weapons": [
+                    "Karabin:\n                                                    Sportowa",
+                    "Pistolet:\n                                                    Sportowa",
+                    "Strzelba:\n                                                    Sportowa",
+                    "Klasa:\n                                                                                                    Open"
+                ]
+            }
+        ]
+    },
+    {
         "club": "TARCZA Poznań",
         "location": "Strzelnica NITRO Mościenica os. Lipowe 16+",
         "latitude": null,
@@ -6113,6 +6188,7 @@
             {
                 "date": "15 - 17 sty 2027",
                 "name": "III EDYCJA POZNAŃ FIVE STEEL O PUCHAR PREZESA WIELKOPOLSKIEGO ZWIĄZKU SPOROWEGO",
+                "regulation_link": "https://portal.wzss.pl/regulation/1687",
                 "weapons": [
                     "Karabin:\n                                                    Dynamiczna",
                     "Pistolet:\n                                                    Dynamiczna",
@@ -6267,6 +6343,58 @@
                 "date": "21 lut 2027",
                 "name": "XII Zimowe Zawody o Puchar Prezesa RKS BOCK",
                 "weapons": [
+                    "Strzelba:\n                                                    Sportowa",
+                    "Klasa:\n                                                                                                    Open"
+                ]
+            }
+        ]
+    },
+    {
+        "club": "ZBROJOWNIA Suchy Las",
+        "location": "Strzelnica Lizawka",
+        "latitude": null,
+        "longitude": null,
+        "website": "https://portal.wzss.pl",
+        "competitions": [
+            {
+                "date": "21 lut 2027",
+                "name": "Otwarte Zawody Historyczne \"Bitwa o Cytadelę\"",
+                "regulation_link": "https://portal.wzss.pl/regulation/1694",
+                "weapons": [
+                    "Karabin:\n                                                    Sportowa",
+                    "Pistolet:\n                                                    Sportowa",
+                    "Strzelba:\n                                                    Sportowa",
+                    "Klasa:\n                                                                                                    Open"
+                ]
+            },
+            {
+                "date": "23 maj 2027",
+                "name": "Otwarte Zawody Historyczne \"Bitwa o Monte Cassino\" \"",
+                "weapons": [
+                    "Karabin:\n                                                    Sportowa",
+                    "Pistolet:\n                                                    Sportowa",
+                    "Strzelba:\n                                                    Sportowa",
+                    "Klasa:\n                                                                                                    Open"
+                ]
+            },
+            {
+                "date": "15 sie 2027",
+                "name": "Otwarte Zawody Historyczne \"Święto Wojska Polskiego\"",
+                "regulation_link": "https://portal.wzss.pl/regulation/1698",
+                "weapons": [
+                    "Karabin:\n                                                    Sportowa",
+                    "Pistolet:\n                                                    Sportowa",
+                    "Strzelba:\n                                                    Sportowa",
+                    "Klasa:\n                                                                                                    Open"
+                ]
+            },
+            {
+                "date": "7 lis 2027",
+                "name": "Otwarte Zawody Historyczne \"Święto Niepodległości\"",
+                "regulation_link": "https://portal.wzss.pl/regulation/1700",
+                "weapons": [
+                    "Karabin:\n                                                    Sportowa",
+                    "Pistolet:\n                                                    Sportowa",
                     "Strzelba:\n                                                    Sportowa",
                     "Klasa:\n                                                                                                    Open"
                 ]
