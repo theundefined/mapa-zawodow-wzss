@@ -8,7 +8,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20260110
 DTEND;VALUE=DATE:20260111
-DTSTAMP:20261229T101345Z
+DTSTAMP:20261230T100442Z
 UID:20260110-otwarte_zawody_strzeleckie_rozpoczecie_sezonu@wzss.map
 SUMMARY:Otwarte Zawody Strzeleckie „Rozpoczęcie Sezonu”
 DESCRIPTION:Bronie: Karabin: Sportowa\, Pistolet: Sportowa\, Strzelba: Spor
@@ -19,7 +19,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20260201
 DTEND;VALUE=DATE:20260202
-DTSTAMP:20261229T101345Z
+DTSTAMP:20261230T100442Z
 UID:20260201-otwarte_zawody_strzeleckie_zawody_rocznicowe@wzss.map
 SUMMARY:Otwarte Zawody Strzeleckie „Zawody Rocznicowe”
 DESCRIPTION:Bronie: Karabin: Sportowa\, Pistolet: Sportowa\, Strzelba: Spor
@@ -30,7 +30,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20260315
 DTEND;VALUE=DATE:20260316
-DTSTAMP:20261229T101345Z
+DTSTAMP:20261230T100442Z
 UID:20260315-otwarte_zawody_strzeleckie_zawody_wiosenne@wzss.map
 SUMMARY:Otwarte Zawody Strzeleckie „Zawody Wiosenne”
 DESCRIPTION:Bronie: Karabin: Sportowa\, Pistolet: Sportowa\, Strzelba: Spor

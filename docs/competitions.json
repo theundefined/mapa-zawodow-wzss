@@ -2163,6 +2163,185 @@
                     "Strzelba:\n                                                    Dynamiczna",
                     "Klasa:\n                                                                                                    Open"
                 ]
+            },
+            {
+                "date": "21 lut 2027",
+                "name": "Zimowe zawody karabin centralny zapłon, snajper i mini snajper – 100m",
+                "regulation_link": "https://portal.wzss.pl/regulation/1704",
+                "weapons": [
+                    "Karabin:\n                                                    Sportowa",
+                    "Klasa:\n                                                                                                    Open"
+                ]
+            },
+            {
+                "date": "20 mar 2027",
+                "name": "Klubowa strzelba dynamiczna/zaliczeniowa",
+                "weapons": [
+                    "Strzelba:\n                                                    Dynamiczna",
+                    "Klasa:\n                                                                                                    Open"
+                ]
+            },
+            {
+                "date": "21 mar 2027",
+                "name": "Strzelba IPSC lvl1 – I Runda Pucharu Klubu KS Tarcza Szamotuły",
+                "weapons": [
+                    "Strzelba:\n                                                    Dynamiczna",
+                    "Klasa:\n                                                                                                    Open"
+                ]
+            },
+            {
+                "date": "4 kwi 2027",
+                "name": "Karabin centralnego zapłonu, snajper i mini snajper 100m – Memoriał M. Michalskiego",
+                "regulation_link": "https://portal.wzss.pl/regulation/1708",
+                "weapons": [
+                    "Karabin:\n                                                    Sportowa",
+                    "Klasa:\n                                                                                                    Open"
+                ]
+            },
+            {
+                "date": "25 kwi 2027",
+                "name": "Wiosna 2027 – Inauguracja sezonu strzeleckiego",
+                "regulation_link": "https://portal.wzss.pl/regulation/1710",
+                "weapons": [
+                    "Karabin:\n                                                    Sportowa",
+                    "Pistolet:\n                                                    Sportowa",
+                    "Klasa:\n                                                                                                    Open"
+                ]
+            },
+            {
+                "date": "9 maj 2027",
+                "name": "Wiosenne IPSC pistolet .22lr i mini rifle .22lr",
+                "weapons": [
+                    "Karabin:\n                                                    Dynamiczna",
+                    "Pistolet:\n                                                    Dynamiczna",
+                    "Klasa:\n                                                                                                    Open"
+                ]
+            },
+            {
+                "date": "15 maj 2027",
+                "name": "Puchar KS TARCZA Szamotuły Shoot Off - 2027 - I Runda",
+                "weapons": [
+                    "Pistolet:\n                                                    Dynamiczna",
+                    "Klasa:\n                                                                                                    Open"
+                ]
+            },
+            {
+                "date": "23 maj 2027",
+                "name": "Karabin centralnego zapłonu, snajper i mini snajper 100m – Puchar Janusza Olszyka",
+                "regulation_link": "https://portal.wzss.pl/regulation/1713",
+                "weapons": [
+                    "Karabin:\n                                                    Sportowa",
+                    "Klasa:\n                                                                                                    Open"
+                ]
+            },
+            {
+                "date": "5 cze 2027",
+                "name": "X Mistrzostwa Wielkopolski w Strzelaniu z Broni Historycznej Centralnego Zapłonu",
+                "regulation_link": "https://portal.wzss.pl/regulation/1714",
+                "weapons": [
+                    "Karabin:\n                                                    Sportowa",
+                    "Pistolet:\n                                                    Sportowa",
+                    "Klasa:\n                                                                                                    Open"
+                ]
+            },
+            {
+                "date": "26 cze 2027",
+                "name": "Klubowa strzelba dynamiczna/zaliczeniowa",
+                "weapons": [
+                    "Strzelba:\n                                                    Dynamiczna",
+                    "Klasa:\n                                                                                                    Open"
+                ]
+            },
+            {
+                "date": "27 cze 2027",
+                "name": "Strzelba IPSC lvl1 – II Runda Pucharu Klubu KS Tarcza Szamotuły",
+                "weapons": [
+                    "Strzelba:\n                                                    Dynamiczna",
+                    "Klasa:\n                                                                                                    Open"
+                ]
+            },
+            {
+                "date": "8 sie 2027",
+                "name": "XVI Turniej strzelecki o Puchar Starosty Szamotulskiego",
+                "regulation_link": "https://portal.wzss.pl/regulation/1718",
+                "weapons": [
+                    "Karabin:\n                                                    Sportowa",
+                    "Pistolet:\n                                                    Sportowa",
+                    "Klasa:\n                                                                                                    Open"
+                ]
+            },
+            {
+                "date": "22 sie 2027",
+                "name": "Puchar KS TARCZA Szamotuły Shoot Off - 2027 - II Runda",
+                "weapons": [
+                    "Karabin:\n                                                    Sportowa",
+                    "Pistolet:\n                                                    Sportowa",
+                    "Klasa:\n                                                                                                    Open"
+                ]
+            },
+            {
+                "date": "4 wrz 2027",
+                "name": "Mistrzostwa klubowe – TARCZA Szamotuły 2027",
+                "regulation_link": "https://portal.wzss.pl/regulation/1720",
+                "weapons": [
+                    "Karabin:\n                                                    Sportowa",
+                    "Pistolet:\n                                                    Sportowa",
+                    "Klasa:\n                                                                                                    Open"
+                ]
+            },
+            {
+                "date": "19 wrz 2027",
+                "name": "Jesienne IPSC pistolet .22lr i mini rifle .22lr",
+                "weapons": [
+                    "Karabin:\n                                                    Dynamiczna",
+                    "Pistolet:\n                                                    Dynamiczna",
+                    "Klasa:\n                                                                                                    Open"
+                ]
+            },
+            {
+                "date": "2 paź 2027",
+                "name": "Klubowa strzelba dynamiczna/zaliczeniowa",
+                "weapons": [
+                    "Strzelba:\n                                                    Dynamiczna",
+                    "Klasa:\n                                                                                                    Open"
+                ]
+            },
+            {
+                "date": "3 paź 2027",
+                "name": "Strzelba IPSC lvl1 – III Runda Pucharu Klubu KS Tarcza Szamotuły",
+                "weapons": [
+                    "Strzelba:\n                                                    Dynamiczna",
+                    "Klasa:\n                                                                                                    Open"
+                ]
+            },
+            {
+                "date": "6 lis 2027",
+                "name": "Karabin centralnego zapłonu, snajper i mini snajper 100m – Mistrzostwa Klubu 2027",
+                "regulation_link": "https://portal.wzss.pl/regulation/1725",
+                "weapons": [
+                    "Karabin:\n                                                    Sportowa",
+                    "Klasa:\n                                                                                                    Open"
+                ]
+            },
+            {
+                "date": "21 lis 2027",
+                "name": "Jesień 2027 – Zakończenie sezonu strzeleckiego",
+                "regulation_link": "https://portal.wzss.pl/regulation/1726",
+                "weapons": [
+                    "Karabin:\n                                                    Sportowa",
+                    "Pistolet:\n                                                    Sportowa",
+                    "Klasa:\n                                                                                                    Open"
+                ]
+            },
+            {
+                "date": "5 gru 2027",
+                "name": "Zimowe zawody dynamiczne 2027",
+                "weapons": [
+                    "Karabin:\n                                                    Dynamiczna",
+                    "Pistolet:\n                                                    Dynamiczna",
+                    "Strzelba:\n                                                    Dynamiczna",
+                    "Klasa:\n                                                                                                    Open"
+                ]
             }
         ]
     },
@@ -6198,6 +6377,35 @@
         ]
     },
     {
+        "club": "TARCZA Szamotuły",
+        "location": "Szklarnia 6A, 64-510 Wronki",
+        "latitude": null,
+        "longitude": null,
+        "website": "https://portal.wzss.pl",
+        "competitions": [
+            {
+                "date": "16 sty 2027",
+                "name": "Zimowy turniej strzelecki KS TARCZA Szamotuły - runda 1",
+                "regulation_link": "https://portal.wzss.pl/regulation/1702",
+                "weapons": [
+                    "Karabin:\n                                                    Sportowa",
+                    "Pistolet:\n                                                    Sportowa",
+                    "Klasa:\n                                                                                                    Open"
+                ]
+            },
+            {
+                "date": "6 mar 2027",
+                "name": "Zimowy turniej strzelecki KS TARCZA Szamotuły - runda 3",
+                "regulation_link": "https://portal.wzss.pl/regulation/1705",
+                "weapons": [
+                    "Karabin:\n                                                    Sportowa",
+                    "Pistolet:\n                                                    Sportowa",
+                    "Klasa:"
+                ]
+            }
+        ]
+    },
+    {
         "club": "PERUN Luboń",
         "location": "Cieśle Centrum Strzeleckie Perun",
         "latitude": null,
@@ -6324,6 +6532,25 @@
             {
                 "date": "30 sty 2027",
                 "name": "Zawody z okazji 107 rocznicy powrotu Rawicza do Polski",
+                "weapons": [
+                    "Karabin:\n                                                    Sportowa",
+                    "Pistolet:\n                                                    Sportowa",
+                    "Klasa:\n                                                                                                    Open"
+                ]
+            }
+        ]
+    },
+    {
+        "club": "TARCZA Szamotuły",
+        "location": "Szklarnia 6A, 54-510 Wronki",
+        "latitude": null,
+        "longitude": null,
+        "website": "https://portal.wzss.pl",
+        "competitions": [
+            {
+                "date": "14 lut 2027",
+                "name": "Zimowy turniej strzelecki KS TARCZA Szamotuły - runda 2",
+                "regulation_link": "https://portal.wzss.pl/regulation/1703",
                 "weapons": [
                     "Karabin:\n                                                    Sportowa",
                     "Pistolet:\n                                                    Sportowa",
@@ -6505,6 +6732,24 @@
         ]
     },
     {
+        "club": "TARCZA Szamotuły",
+        "location": "Dąbrówka Leśna 64-600",
+        "latitude": null,
+        "longitude": null,
+        "website": "https://portal.wzss.pl",
+        "competitions": [
+            {
+                "date": "17 kwi 2027",
+                "name": "TRAP 25 – Puchar Prezesa KS Tarcza Szamotuły",
+                "regulation_link": "https://portal.wzss.pl/regulation/1709",
+                "weapons": [
+                    "Strzelba:\n                                                    Sportowa",
+                    "Klasa:\n                                                                                                    Open"
+                ]
+            }
+        ]
+    },
+    {
         "club": "BK Rawicz",
         "location": "Rawicz , ul. Targowa 1",
         "latitude": null,
@@ -6652,6 +6897,33 @@
                 "weapons": [
                     "Karabin:\n                                                    Sportowa",
                     "Pistolet:\n                                                    Sportowa",
+                    "Strzelba:\n                                                    Sportowa",
+                    "Klasa:\n                                                                                                    Open"
+                ]
+            }
+        ]
+    },
+    {
+        "club": "TARCZA Szamotuły",
+        "location": "64-600 Dąbrówka Leśna",
+        "latitude": null,
+        "longitude": null,
+        "website": "https://portal.wzss.pl",
+        "competitions": [
+            {
+                "date": "25 lip 2027",
+                "name": "TRAP 25 – Wakacyjny rzutek",
+                "regulation_link": "https://portal.wzss.pl/regulation/1717",
+                "weapons": [
+                    "Strzelba:\n                                                    Sportowa",
+                    "Klasa:\n                                                                                                    Open"
+                ]
+            },
+            {
+                "date": "17 paź 2027",
+                "name": "TRAP 25 – Puchar Klubu KS Tarcza Szamotuły",
+                "regulation_link": "https://portal.wzss.pl/regulation/1724",
+                "weapons": [
                     "Strzelba:\n                                                    Sportowa",
                     "Klasa:\n                                                                                                    Open"
                 ]
