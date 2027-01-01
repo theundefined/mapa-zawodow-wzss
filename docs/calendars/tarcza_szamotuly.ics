@@ -8,7 +8,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20260222
 DTEND;VALUE=DATE:20260223
-DTSTAMP:20261231T095745Z
+DTSTAMP:20270101T102753Z
 UID:20260222-karabin_centralnego_zaplon_snajper_i_mini_snajper_100m@wzss.ma
  p
 SUMMARY:Karabin centralnego zapłon\, snajper i mini snajper – 100m
@@ -19,7 +19,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20260321
 DTEND;VALUE=DATE:20260322
-DTSTAMP:20261231T095745Z
+DTSTAMP:20270101T102753Z
 UID:20260321-klubowa_strzelba_dynamiczna@wzss.map
 SUMMARY:Klubowa strzelba dynamiczna
 DESCRIPTION:Bronie: Strzelba: Dynamiczna\, Klasa: Open\nRegulamin: https://
@@ -29,7 +29,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20260322
 DTEND;VALUE=DATE:20260323
-DTSTAMP:20261231T095745Z
+DTSTAMP:20270101T102753Z
 UID:20260322-strzelba_ipsc_lvl1_i_runda_pucharu_klubu_ks_tarcza_szamotuly@w
  zss.map
 SUMMARY:Strzelba IPSC lvl1 – I Runda Pucharu Klubu KS Tarcza Szamotuły
@@ -40,7 +40,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20260329
 DTEND;VALUE=DATE:20260330
-DTSTAMP:20261231T095745Z
+DTSTAMP:20270101T102753Z
 UID:20260329-karabin_centralnego_zaplonu_snajper_i_mini_snajper_100m_memori
  al_m_michalskiego@wzss.map
 SUMMARY:Karabin centralnego zapłonu\, snajper i mini snajper 100m – Memo
@@ -52,7 +52,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20260426
 DTEND;VALUE=DATE:20260427
-DTSTAMP:20261231T095745Z
+DTSTAMP:20270101T102753Z
 UID:20260426-wiosna_2026_inauguracja_sezonu_strzeleckiego@wzss.map
 SUMMARY:Wiosna 2026 – Inauguracja sezonu strzeleckiego
 DESCRIPTION:Bronie: Karabin: Sportowa\, Pistolet: Sportowa\, Klasa: Open\nR
@@ -62,7 +62,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20260510
 DTEND;VALUE=DATE:20260511
-DTSTAMP:20261231T095745Z
+DTSTAMP:20270101T102753Z
 UID:20260510-wiosenne_ipsc_pistolet_22lr_i_mini_rifle_22lr@wzss.map
 SUMMARY:Wiosenne IPSC pistolet .22lr i mini rifle .22lr
 DESCRIPTION:Bronie: Karabin: Dynamiczna\, Pistolet: Dynamiczna\, Klasa: Ope
@@ -72,7 +72,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20260524
 DTEND;VALUE=DATE:20260525
-DTSTAMP:20261231T095745Z
+DTSTAMP:20270101T102753Z
 UID:20260524-karabin_centralnego_zaplonu_snajper_i_mini_snajper_100m_puchar
  _janusza_olszyka@wzss.map
 SUMMARY:Karabin centralnego zapłonu\, snajper i mini snajper 100m – Puch
@@ -84,7 +84,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20260606
 DTEND;VALUE=DATE:20260607
-DTSTAMP:20261231T095745Z
+DTSTAMP:20270101T102753Z
 UID:20260606-ix_mistrzostwa_wielkopolski_w_strzelaniu_z_broni_historycznej_
  centralnego_zaplonu@wzss.map
 SUMMARY:IX Mistrzostwa Wielkopolski w Strzelaniu z Broni Historycznej Centr
@@ -96,7 +96,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20260627
 DTEND;VALUE=DATE:20260628
-DTSTAMP:20261231T095745Z
+DTSTAMP:20270101T102753Z
 UID:20260627-klubowa_strzelba_dynamiczna@wzss.map
 SUMMARY:Klubowa strzelba dynamiczna
 DESCRIPTION:Bronie: Strzelba: Dynamiczna\, Klasa: Open\nRegulamin: https://
@@ -106,7 +106,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20260628
 DTEND;VALUE=DATE:20260629
-DTSTAMP:20261231T095745Z
+DTSTAMP:20270101T102753Z
 UID:20260628-strzelba_ipsc_lvl1_ii_runda_pucharu_klubu_ks_tarcza_szamotuly@
  wzss.map
 SUMMARY:Strzelba IPSC lvl1 – II Runda Pucharu Klubu KS Tarcza Szamotuły
@@ -117,7 +117,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20260809
 DTEND;VALUE=DATE:20260810
-DTSTAMP:20261231T095745Z
+DTSTAMP:20270101T102753Z
 UID:20260809-xv_turniej_strzelecki_o_puchar_starosty_szamotulskiego@wzss.ma
  p
 SUMMARY:XV Turniej strzelecki o Puchar Starosty Szamotulskiego
@@ -128,7 +128,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20260823
 DTEND;VALUE=DATE:20260824
-DTSTAMP:20261231T095745Z
+DTSTAMP:20270101T102753Z
 UID:20260823-klubowy_shoot_off@wzss.map
 SUMMARY:Klubowy SHOOT OFF
 DESCRIPTION:Bronie: Pistolet: Dynamiczna\, Klasa: Open\nRegulamin: https://
@@ -138,7 +138,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20260906
 DTEND;VALUE=DATE:20260907
-DTSTAMP:20261231T095745Z
+DTSTAMP:20270101T102753Z
 UID:20260906-mistrzostwa_klubowe_20_lecie_ks_tarcza_szamotuly@wzss.map
 SUMMARY:Mistrzostwa klubowe – 20 lecie KS TARCZA Szamotuły
 DESCRIPTION:Bronie: Karabin: Sportowa\, Pistolet: Sportowa\, Klasa:\nRegula
@@ -148,7 +148,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20260920
 DTEND;VALUE=DATE:20260921
-DTSTAMP:20261231T095745Z
+DTSTAMP:20270101T102753Z
 UID:20260920-jesienne_ipsc_pistolet_22lr_i_mini_rifle_22lr@wzss.map
 SUMMARY:Jesienne IPSC pistolet .22lr i mini rifle .22lr
 DESCRIPTION:Bronie: Karabin: Dynamiczna\, Pistolet: Dynamiczna\, Klasa: Ope
@@ -158,7 +158,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261003
 DTEND;VALUE=DATE:20261004
-DTSTAMP:20261231T095745Z
+DTSTAMP:20270101T102753Z
 UID:20261003-klubowa_strzelba_dynamiczna_zaliczeniowa@wzss.map
 SUMMARY:Klubowa strzelba dynamiczna/zaliczeniowa
 DESCRIPTION:Bronie: Strzelba: Dynamiczna\, Klasa: Open\nRegulamin: https://
@@ -168,7 +168,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261004
 DTEND;VALUE=DATE:20261005
-DTSTAMP:20261231T095745Z
+DTSTAMP:20270101T102753Z
 UID:20261004-strzelba_ipsc_lvl1_iii_runda_pucharu_klubu_ks_tarcza_szamotuly
  @wzss.map
 SUMMARY:Strzelba IPSC lvl1 – III Runda Pucharu Klubu KS Tarcza Szamotuły
@@ -179,7 +179,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261025
 DTEND;VALUE=DATE:20261026
-DTSTAMP:20261231T095745Z
+DTSTAMP:20270101T102753Z
 UID:20261025-klubowy_shoot_off@wzss.map
 SUMMARY:Klubowy SHOOT OFF
 DESCRIPTION:Bronie: Pistolet: Dynamiczna\, Klasa: Open\nRegulamin: https://
@@ -189,7 +189,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
-DTSTAMP:20261231T095745Z
+DTSTAMP:20270101T102753Z
 UID:20261108-karabin_centralnego_zaplonu_snajper_i_mini_snajper_100m_mistrz
  ostwa_klubu_2026@wzss.map
 SUMMARY:Karabin centralnego zapłonu\, snajper i mini snajper 100m – Mist
@@ -201,7 +201,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261122
 DTEND;VALUE=DATE:20261123
-DTSTAMP:20261231T095745Z
+DTSTAMP:20270101T102753Z
 UID:20261122-jesien_2026_zakonczenie_sezonu_strzeleckiego@wzss.map
 SUMMARY:Jesień 2026 – Zakończenie sezonu strzeleckiego
 DESCRIPTION:Bronie: Karabin: Sportowa\, Pistolet: Sportowa\, Klasa: Open\nR
@@ -211,7 +211,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261206
 DTEND;VALUE=DATE:20261207
-DTSTAMP:20261231T095745Z
+DTSTAMP:20270101T102753Z
 UID:20261206-zimowe_zawody_dynamiczne_2026@wzss.map
 SUMMARY:Zimowe zawody dynamiczne 2026
 DESCRIPTION:Bronie: Karabin: Dynamiczna\, Pistolet: Dynamiczna\, Strzelba: 
@@ -222,7 +222,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270221
 DTEND;VALUE=DATE:20270222
-DTSTAMP:20261231T095745Z
+DTSTAMP:20270101T102753Z
 UID:20270221-zimowe_zawody_karabin_centralny_zaplon_snajper_i_mini_snajper_
  100m@wzss.map
 SUMMARY:Zimowe zawody karabin centralny zapłon\, snajper i mini snajper 
@@ -234,7 +234,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270320
 DTEND;VALUE=DATE:20270321
-DTSTAMP:20261231T095745Z
+DTSTAMP:20270101T102753Z
 UID:20270320-klubowa_strzelba_dynamiczna_zaliczeniowa@wzss.map
 SUMMARY:Klubowa strzelba dynamiczna/zaliczeniowa
 DESCRIPTION:Bronie: Strzelba: Dynamiczna\, Klasa: Open
@@ -243,7 +243,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270321
 DTEND;VALUE=DATE:20270322
-DTSTAMP:20261231T095745Z
+DTSTAMP:20270101T102753Z
 UID:20270321-strzelba_ipsc_lvl1_i_runda_pucharu_klubu_ks_tarcza_szamotuly@w
  zss.map
 SUMMARY:Strzelba IPSC lvl1 – I Runda Pucharu Klubu KS Tarcza Szamotuły
@@ -253,7 +253,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270404
 DTEND;VALUE=DATE:20270405
-DTSTAMP:20261231T095745Z
+DTSTAMP:20270101T102753Z
 UID:20270404-karabin_centralnego_zaplonu_snajper_i_mini_snajper_100m_memori
  al_m_michalskiego@wzss.map
 SUMMARY:Karabin centralnego zapłonu\, snajper i mini snajper 100m – Memo
@@ -265,7 +265,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270425
 DTEND;VALUE=DATE:20270426
-DTSTAMP:20261231T095745Z
+DTSTAMP:20270101T102753Z
 UID:20270425-wiosna_2027_inauguracja_sezonu_strzeleckiego@wzss.map
 SUMMARY:Wiosna 2027 – Inauguracja sezonu strzeleckiego
 DESCRIPTION:Bronie: Karabin: Sportowa\, Pistolet: Sportowa\, Klasa: Open\nR
@@ -275,7 +275,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270509
 DTEND;VALUE=DATE:20270510
-DTSTAMP:20261231T095745Z
+DTSTAMP:20270101T102753Z
 UID:20270509-wiosenne_ipsc_pistolet_22lr_i_mini_rifle_22lr@wzss.map
 SUMMARY:Wiosenne IPSC pistolet .22lr i mini rifle .22lr
 DESCRIPTION:Bronie: Karabin: Dynamiczna\, Pistolet: Dynamiczna\, Klasa: Ope
@@ -285,7 +285,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270515
 DTEND;VALUE=DATE:20270516
-DTSTAMP:20261231T095745Z
+DTSTAMP:20270101T102753Z
 UID:20270515-puchar_ks_tarcza_szamotuly_shoot_off_2027_i_runda@wzss.map
 SUMMARY:Puchar KS TARCZA Szamotuły Shoot Off - 2027 - I Runda
 DESCRIPTION:Bronie: Pistolet: Dynamiczna\, Klasa: Open
@@ -294,7 +294,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270523
 DTEND;VALUE=DATE:20270524
-DTSTAMP:20261231T095745Z
+DTSTAMP:20270101T102753Z
 UID:20270523-karabin_centralnego_zaplonu_snajper_i_mini_snajper_100m_puchar
  _janusza_olszyka@wzss.map
 SUMMARY:Karabin centralnego zapłonu\, snajper i mini snajper 100m – Puch
@@ -306,7 +306,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270605
 DTEND;VALUE=DATE:20270606
-DTSTAMP:20261231T095745Z
+DTSTAMP:20270101T102753Z
 UID:20270605-x_mistrzostwa_wielkopolski_w_strzelaniu_z_broni_historycznej_c
  entralnego_zaplonu@wzss.map
 SUMMARY:X Mistrzostwa Wielkopolski w Strzelaniu z Broni Historycznej Centra
@@ -318,7 +318,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270626
 DTEND;VALUE=DATE:20270627
-DTSTAMP:20261231T095745Z
+DTSTAMP:20270101T102753Z
 UID:20270626-klubowa_strzelba_dynamiczna_zaliczeniowa@wzss.map
 SUMMARY:Klubowa strzelba dynamiczna/zaliczeniowa
 DESCRIPTION:Bronie: Strzelba: Dynamiczna\, Klasa: Open
@@ -327,7 +327,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270627
 DTEND;VALUE=DATE:20270628
-DTSTAMP:20261231T095745Z
+DTSTAMP:20270101T102753Z
 UID:20270627-strzelba_ipsc_lvl1_ii_runda_pucharu_klubu_ks_tarcza_szamotuly@
  wzss.map
 SUMMARY:Strzelba IPSC lvl1 – II Runda Pucharu Klubu KS Tarcza Szamotuły
@@ -337,7 +337,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270808
 DTEND;VALUE=DATE:20270809
-DTSTAMP:20261231T095745Z
+DTSTAMP:20270101T102753Z
 UID:20270808-xvi_turniej_strzelecki_o_puchar_starosty_szamotulskiego@wzss.m
  ap
 SUMMARY:XVI Turniej strzelecki o Puchar Starosty Szamotulskiego
@@ -348,7 +348,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270822
 DTEND;VALUE=DATE:20270823
-DTSTAMP:20261231T095745Z
+DTSTAMP:20270101T102753Z
 UID:20270822-puchar_ks_tarcza_szamotuly_shoot_off_2027_ii_runda@wzss.map
 SUMMARY:Puchar KS TARCZA Szamotuły Shoot Off - 2027 - II Runda
 DESCRIPTION:Bronie: Karabin: Sportowa\, Pistolet: Sportowa\, Klasa: Open
@@ -357,7 +357,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270904
 DTEND;VALUE=DATE:20270905
-DTSTAMP:20261231T095745Z
+DTSTAMP:20270101T102753Z
 UID:20270904-mistrzostwa_klubowe_tarcza_szamotuly_2027@wzss.map
 SUMMARY:Mistrzostwa klubowe – TARCZA Szamotuły 2027
 DESCRIPTION:Bronie: Karabin: Sportowa\, Pistolet: Sportowa\, Klasa: Open\nR
@@ -367,7 +367,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270919
 DTEND;VALUE=DATE:20270920
-DTSTAMP:20261231T095745Z
+DTSTAMP:20270101T102753Z
 UID:20270919-jesienne_ipsc_pistolet_22lr_i_mini_rifle_22lr@wzss.map
 SUMMARY:Jesienne IPSC pistolet .22lr i mini rifle .22lr
 DESCRIPTION:Bronie: Karabin: Dynamiczna\, Pistolet: Dynamiczna\, Klasa: Ope
@@ -377,7 +377,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20271002
 DTEND;VALUE=DATE:20271003
-DTSTAMP:20261231T095745Z
+DTSTAMP:20270101T102753Z
 UID:20271002-klubowa_strzelba_dynamiczna_zaliczeniowa@wzss.map
 SUMMARY:Klubowa strzelba dynamiczna/zaliczeniowa
 DESCRIPTION:Bronie: Strzelba: Dynamiczna\, Klasa: Open
@@ -386,7 +386,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20271003
 DTEND;VALUE=DATE:20271004
-DTSTAMP:20261231T095745Z
+DTSTAMP:20270101T102753Z
 UID:20271003-strzelba_ipsc_lvl1_iii_runda_pucharu_klubu_ks_tarcza_szamotuly
  @wzss.map
 SUMMARY:Strzelba IPSC lvl1 – III Runda Pucharu Klubu KS Tarcza Szamotuły
@@ -396,7 +396,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20271106
 DTEND;VALUE=DATE:20271107
-DTSTAMP:20261231T095745Z
+DTSTAMP:20270101T102753Z
 UID:20271106-karabin_centralnego_zaplonu_snajper_i_mini_snajper_100m_mistrz
  ostwa_klubu_2027@wzss.map
 SUMMARY:Karabin centralnego zapłonu\, snajper i mini snajper 100m – Mist
@@ -408,7 +408,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20271121
 DTEND;VALUE=DATE:20271122
-DTSTAMP:20261231T095745Z
+DTSTAMP:20270101T102753Z
 UID:20271121-jesien_2027_zakonczenie_sezonu_strzeleckiego@wzss.map
 SUMMARY:Jesień 2027 – Zakończenie sezonu strzeleckiego
 DESCRIPTION:Bronie: Karabin: Sportowa\, Pistolet: Sportowa\, Klasa: Open\nR
@@ -418,7 +418,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20271205
 DTEND;VALUE=DATE:20271206
-DTSTAMP:20261231T095745Z
+DTSTAMP:20270101T102753Z
 UID:20271205-zimowe_zawody_dynamiczne_2027@wzss.map
 SUMMARY:Zimowe zawody dynamiczne 2027
 DESCRIPTION:Bronie: Karabin: Dynamiczna\, Pistolet: Dynamiczna\, Strzelba: 
@@ -428,7 +428,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20260418
 DTEND;VALUE=DATE:20260419
-DTSTAMP:20261231T095745Z
+DTSTAMP:20270101T102753Z
 UID:20260418-trap_25_puchar_prezesa_ks_tarcza_szamotuly@wzss.map
 SUMMARY:TRAP 25 – Puchar Prezesa KS Tarcza Szamotuły
 DESCRIPTION:Bronie: Strzelba: Sportowa\, Klasa: Open\nRegulamin: https://po
@@ -438,7 +438,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20260726
 DTEND;VALUE=DATE:20260727
-DTSTAMP:20261231T095745Z
+DTSTAMP:20270101T102753Z
 UID:20260726-trap_25_wakacyjny_rzutek@wzss.map
 SUMMARY:TRAP 25 – Wakacyjny rzutek
 DESCRIPTION:Bronie: Strzelba: Sportowa\, Klasa: Open\nRegulamin: https://po
@@ -448,7 +448,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261018
 DTEND;VALUE=DATE:20261019
-DTSTAMP:20261231T095745Z
+DTSTAMP:20270101T102753Z
 UID:20261018-trap_25_puchar_klubu_ks_tarcza_szamotuly@wzss.map
 SUMMARY:TRAP 25 – Puchar Klubu KS Tarcza Szamotuły
 DESCRIPTION:Bronie: Strzelba: Sportowa\, Klasa: Open\nRegulamin: https://po
@@ -458,7 +458,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270116
 DTEND;VALUE=DATE:20270117
-DTSTAMP:20261231T095745Z
+DTSTAMP:20270101T102753Z
 UID:20270116-zimowy_turniej_strzelecki_ks_tarcza_szamotuly_runda_1@wzss.map
 SUMMARY:Zimowy turniej strzelecki KS TARCZA Szamotuły - runda 1
 DESCRIPTION:Bronie: Karabin: Sportowa\, Pistolet: Sportowa\, Klasa: Open\nR
@@ -468,7 +468,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270306
 DTEND;VALUE=DATE:20270307
-DTSTAMP:20261231T095745Z
+DTSTAMP:20270101T102753Z
 UID:20270306-zimowy_turniej_strzelecki_ks_tarcza_szamotuly_runda_3@wzss.map
 SUMMARY:Zimowy turniej strzelecki KS TARCZA Szamotuły - runda 3
 DESCRIPTION:Bronie: Karabin: Sportowa\, Pistolet: Sportowa\, Klasa:\nRegula
@@ -478,7 +478,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270214
 DTEND;VALUE=DATE:20270215
-DTSTAMP:20261231T095745Z
+DTSTAMP:20270101T102753Z
 UID:20270214-zimowy_turniej_strzelecki_ks_tarcza_szamotuly_runda_2@wzss.map
 SUMMARY:Zimowy turniej strzelecki KS TARCZA Szamotuły - runda 2
 DESCRIPTION:Bronie: Karabin: Sportowa\, Pistolet: Sportowa\, Klasa: Open\nR
@@ -488,7 +488,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270417
 DTEND;VALUE=DATE:20270418
-DTSTAMP:20261231T095745Z
+DTSTAMP:20270101T102753Z
 UID:20270417-trap_25_puchar_prezesa_ks_tarcza_szamotuly@wzss.map
 SUMMARY:TRAP 25 – Puchar Prezesa KS Tarcza Szamotuły
 DESCRIPTION:Bronie: Strzelba: Sportowa\, Klasa: Open\nRegulamin: https://po
@@ -498,7 +498,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20270725
 DTEND;VALUE=DATE:20270726
-DTSTAMP:20261231T095745Z
+DTSTAMP:20270101T102753Z
 UID:20270725-trap_25_wakacyjny_rzutek@wzss.map
 SUMMARY:TRAP 25 – Wakacyjny rzutek
 DESCRIPTION:Bronie: Strzelba: Sportowa\, Klasa: Open\nRegulamin: https://po
@@ -508,7 +508,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20271017
 DTEND;VALUE=DATE:20271018
-DTSTAMP:20261231T095745Z
+DTSTAMP:20270101T102753Z
 UID:20271017-trap_25_puchar_klubu_ks_tarcza_szamotuly@wzss.map
 SUMMARY:TRAP 25 – Puchar Klubu KS Tarcza Szamotuły
 DESCRIPTION:Bronie: Strzelba: Sportowa\, Klasa: Open\nRegulamin: https://po

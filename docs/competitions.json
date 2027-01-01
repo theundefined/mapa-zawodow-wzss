@@ -3626,6 +3626,28 @@
                     "Strzelba:\n                                                    Sportowa",
                     "Klasa:\n                                                                                                    Open"
                 ]
+            },
+            {
+                "date": "3 kwi 2027",
+                "name": "Zawody Hetmańskie",
+                "regulation_link": "https://portal.wzss.pl/regulation/1730",
+                "weapons": [
+                    "Karabin:\n                                                    Sportowa",
+                    "Pistolet:\n                                                    Sportowa",
+                    "Strzelba:\n                                                    Sportowa",
+                    "Klasa:\n                                                                                                    Open"
+                ]
+            },
+            {
+                "date": "1 maj 2027",
+                "name": "Zawody Koronacyjne",
+                "regulation_link": "https://portal.wzss.pl/regulation/1731",
+                "weapons": [
+                    "Karabin:\n                                                    Sportowa",
+                    "Pistolet:\n                                                    Sportowa",
+                    "Strzelba:\n                                                    Sportowa",
+                    "Klasa:\n                                                                                                    Open"
+                ]
             }
         ]
     },
@@ -6542,6 +6564,26 @@
         ]
     },
     {
+        "club": "AMARANT Poznań",
+        "location": "ul. Dobieżyńska, w parku koło Miejsko-Gminnego Ośrodka Kultury",
+        "latitude": null,
+        "longitude": null,
+        "website": "https://portal.wzss.pl",
+        "competitions": [
+            {
+                "date": "7 lut 2027",
+                "name": "Zawody Królewskie",
+                "regulation_link": "https://portal.wzss.pl/regulation/1728",
+                "weapons": [
+                    "Karabin:\n                                                    Sportowa",
+                    "Pistolet:\n                                                    Sportowa",
+                    "Strzelba:\n                                                    Sportowa",
+                    "Klasa:\n                                                                                                    Open"
+                ]
+            }
+        ]
+    },
+    {
         "club": "TARCZA Szamotuły",
         "location": "Szklarnia 6A, 54-510 Wronki",
         "latitude": null,
@@ -6620,6 +6662,26 @@
                 "date": "7 lis 2027",
                 "name": "Otwarte Zawody Historyczne \"Święto Niepodległości\"",
                 "regulation_link": "https://portal.wzss.pl/regulation/1700",
+                "weapons": [
+                    "Karabin:\n                                                    Sportowa",
+                    "Pistolet:\n                                                    Sportowa",
+                    "Strzelba:\n                                                    Sportowa",
+                    "Klasa:\n                                                                                                    Open"
+                ]
+            }
+        ]
+    },
+    {
+        "club": "AMARANT Poznań",
+        "location": "Buk, ul. Dobieżyńska (w parku przy Miejsko-Gminnym Ośrodku Kultury)",
+        "latitude": null,
+        "longitude": null,
+        "website": "https://portal.wzss.pl",
+        "competitions": [
+            {
+                "date": "14 mar 2027",
+                "name": "Zawody Związkowe",
+                "regulation_link": "https://portal.wzss.pl/regulation/1729",
                 "weapons": [
                     "Karabin:\n                                                    Sportowa",
                     "Pistolet:\n                                                    Sportowa",
