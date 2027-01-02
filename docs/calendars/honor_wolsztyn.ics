@@ -8,7 +8,7 @@ REFRESH-INTERVAL;VALUE=DURATION:P1D
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20260418
 DTEND;VALUE=DATE:20260419
-DTSTAMP:20270101T102753Z
+DTSTAMP:20270102T094425Z
 UID:20260418-war_of_honor_2026_edycja_1_na_podtrzymanie_licencji_zawodnicze
  nj_na_rok_2027@wzss.map
 SUMMARY:"War of HONOR 2026" Edycja 1 na podtrzymanie licencji zawodniczenj 
@@ -21,7 +21,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20260607
 DTEND;VALUE=DATE:20260608
-DTSTAMP:20270101T102753Z
+DTSTAMP:20270102T094425Z
 UID:20260607-war_of_honor_2026_edycja_2_zawodow_rozgrywamy_8_konkurencji_ko
  mplet_na_przedluzenie_licencji_zawodniczej_na_rok_2027_z_nagrodami_w_klasy
  fikacji_generalnej_za_miejsca_1_3600_zl_2_2100_zl_3_1000_zl_zapraszamy@wzs
@@ -38,7 +38,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20260905
 DTEND;VALUE=DATE:20260906
-DTSTAMP:20270101T102753Z
+DTSTAMP:20270102T094425Z
 UID:20260905-war_of_honor_2026_edycja_3_zawodow_rozgrywamy_8_konkurencji_ko
  mplet_na_przedluzenie_licencji_zawodniczej_na_rok_2027_z_nagrodami_w_klasy
  fikacji_generalnej_za_miejsca_1_3600_zl_2_2100_zl_3_1000_zl_zapraszamy@wzs
@@ -55,7 +55,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261108
 DTEND;VALUE=DATE:20261109
-DTSTAMP:20270101T102753Z
+DTSTAMP:20270102T094425Z
 UID:20261108-war_of_honor_2026_edycja_4_zawodow_rozgrywamy_8_konkurencji_ko
  mplet_na_przedluzenie_licencji_zawodniczej_na_rok_2027_z_nagrodami_w_klasy
  fikacji_generalnej_za_miejsca_1_3600_zl_2_2100_zl_3_1000_zl_zapraszamy@wzs
@@ -72,7 +72,7 @@ END:VEVENT
 BEGIN:VEVENT
 DTSTART;VALUE=DATE:20261213
 DTEND;VALUE=DATE:20261214
-DTSTAMP:20270101T102753Z
+DTSTAMP:20270102T094425Z
 UID:20261213-war_of_honor_2026_edycja_5_zawodow_rozgrywamy_8_konkurencji_ko
  mplet_na_przedluzenie_licencji_zawodniczej_na_rok_2027_z_nagrodami_w_klasy
  fikacji_generalnej_za_miejsca_1_3600_zl_2_2100_zl_3_1000_zl_zapraszamy@wzs
